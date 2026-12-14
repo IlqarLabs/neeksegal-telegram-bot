@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>THE POWER OF NEGOTIATION — دوره تعاملی مذاکره انگلیسی</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0a1120; --bg2:#0e1830; --panel:#121f3a; --panel2:#16264a;
+  --line:rgba(148,178,255,.16); --ink:#eef3ff; --muted:#a7b6d8; --faint:#7c8db4;
+  --gold:#f2b544; --gold2:#ffd27a; --teal:#2dd4bf; --red:#fb7185; --green:#4ade80;
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:
+  radial-gradient(900px 500px at 85% -10%,rgba(242,181,68,.14),transparent 60%),
+  radial-gradient(800px 600px at 0% 30%,rgba(45,212,191,.08),transparent 60%),
+  linear-gradient(180deg,var(--bg),var(--bg2) 40%,var(--bg));
+  color:var(--ink);font-family:Vazirmatn,system-ui,Tahoma,sans-serif;line-height:1.9;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.en{direction:ltr;unicode-bidi:isolate;font-family:Georgia,'Times New Roman',serif;letter-spacing:.01em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 90px}
+button{font-family:inherit;cursor:pointer;min-height:2rem}
+a{color:var(--gold2)}
+.hero{padding:52px 0 30px;text-align:center}
+.kicker{display:inline-block;border:1px solid rgba(242,181,68,.45);color:var(--gold2);
+  border-radius:999px;padding:4px 16px;font-size:.85rem;background:rgba(242,181,68,.08)}
+h1{font-family:Georgia,serif;direction:ltr;font-size:clamp(2rem,6.4vw,4rem);line-height:1.15;margin:22px 0 6px;
+  background:linear-gradient(92deg,#fff 20%,var(--gold2) 55%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{font-size:clamp(1.15rem,3vw,1.55rem);font-weight:700;margin:8px 0 4px}
+.hero .lead{color:var(--muted);max-width:720px;margin:10px auto 0;font-size:1.02rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:24px 0 6px}
+.chip{border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:999px;padding:5px 14px;font-size:.9rem;color:var(--muted)}
+.chip b{color:var(--ink);font-weight:600}
+.cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{border:0;border-radius:14px;padding:13px 28px;font-size:1rem;font-weight:800;min-height:50px;
+  background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231603;box-shadow:0 10px 28px rgba(242,181,68,.28)}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);box-shadow:none;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:820px;margin:38px auto 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px 8px}
+.stat .n{font-size:1.7rem;font-weight:900;color:var(--gold2);line-height:1.2}
+.stat .t{color:var(--muted);font-size:.85rem}
+.progress-box{position:sticky;top:10px;z-index:20;background:rgba(14,24,48,.92);backdrop-filter:blur(8px);
+  border:1px solid var(--line);border-radius:16px;padding:12px 16px;margin:34px 0 8px;
+  display:flex;align-items:center;gap:14px}
+.progress-box .lbl{font-size:.9rem;color:var(--muted);white-space:nowrap}
+.progress-box .lbl b{color:var(--gold2)}
+.bar{flex:1;height:10px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--teal),var(--gold));transition:width .5s ease}
+section{margin-top:52px}
+h2{font-size:clamp(1.35rem,3.4vw,1.8rem);margin:0 0 6px}
+.sec-lead{color:var(--muted);margin:0 0 22px;max-width:760px}
+.outcomes{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px}
+.outcome{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.outcome .ic{font-size:1.5rem;line-height:1}
+.outcome h3{margin:10px 0 2px;font-size:1.02rem}
+.outcome p{margin:0;color:var(--muted);font-size:.9rem}
+.mod-tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:10px}
+.mod-tab{text-align:right;background:var(--panel);border:1px solid var(--line);color:var(--ink);
+  border-radius:16px;padding:14px;min-height:92px;position:relative;transition:border-color .2s,background .2s}
+.mod-tab:hover{border-color:rgba(242,181,68,.5)}
+.mod-tab.active{background:var(--panel2);border-color:var(--gold)}
+.mod-tab .num{color:var(--gold);font-weight:900;font-size:.85rem}
+.mod-tab .ttl{display:block;font-weight:700;margin-top:2px;line-height:1.6}
+.mod-tab .en-t{display:block;color:var(--faint);font-size:.78rem;direction:ltr;text-align:right}
+.mod-tab .done{position:absolute;top:10px;left:12px;color:var(--green);font-weight:900;display:none}
+.mod-tab.completed .done{display:block}
+.mod-panel{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3.5vw,32px)}
+.mod-panel h3{margin:0;font-size:1.3rem}
+.mod-panel .goal{color:var(--muted);margin:6px 0 0}
+.mod-panel .goal b{color:var(--teal)}
+h4.sub-h{margin:28px 0 12px;font-size:1rem;color:var(--gold2)}
+.phrases{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.phrase{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:16px;padding:16px}
+.phrase .en-line{font-size:1.08rem;line-height:1.55;color:#fff}
+.phrase .fa-line{color:var(--muted);font-size:.92rem;margin-top:6px}
+.phrase .row{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:8px}
+.tag{font-size:.75rem;color:var(--teal);border:1px solid rgba(45,212,191,.4);border-radius:999px;padding:1px 10px}
+.listen{background:rgba(242,181,68,.12);border:1px solid rgba(242,181,68,.45);color:var(--gold2);
+  border-radius:999px;padding:6px 16px;font-size:.88rem;font-weight:700;min-height:38px}
+.listen:active{background:rgba(242,181,68,.3)}
+.dialogue{background:rgba(0,0,0,.22);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:12px}
+.turn{display:flex;gap:10px;align-items:flex-start}
+.avatar{flex:0 0 38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:.85rem}
+.avatar.you{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231603}
+.avatar.them{background:#26365e;color:#cfe0ff}
+.turn .who{font-size:.78rem;color:var(--faint)}
+.turn .say{line-height:1.6}
+.turn .say .en{font-size:1.02rem}
+.turn .tr{color:var(--muted);font-size:.88rem}
+.practice{background:rgba(45,212,191,.06);border:1px solid rgba(45,212,191,.3);border-radius:16px;padding:18px}
+.practice .q{font-weight:700;margin:0 0 4px}
+.opts{display:grid;gap:10px;margin-top:14px}
+.opt{text-align:right;background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--ink);
+  border-radius:14px;padding:13px 16px;font-size:.98rem;min-height:50px;line-height:1.7}
+.opt:hover{border-color:rgba(242,181,68,.55)}
+.opt.correct{border-color:var(--green);background:rgba(74,222,128,.12)}
+.opt.wrong{border-color:var(--red);background:rgba(251,113,133,.1)}
+.opt:disabled{cursor:default;opacity:.92}
+.feedback{margin-top:14px;border-radius:12px;padding:12px 16px;display:none;font-size:.95rem}
+.feedback.show{display:block}
+.feedback.ok{background:rgba(74,222,128,.12);border:1px solid rgba(74,222,128,.45)}
+.feedback.no{background:rgba(251,113,133,.1);border:1px solid rgba(251,113,133,.45)}
+.next-row{display:flex;justify-content:space-between;gap:10px;margin-top:26px;flex-wrap:wrap}
+.nav-btn{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:12px;
+  padding:10px 20px;font-weight:700;min-height:46px}
+.nav-btn:disabled{opacity:.35;cursor:default}
+.nav-btn.primary{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231603;border:0}
+.sim{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid rgba(242,181,68,.4);
+  border-radius:24px;padding:clamp(18px,3.5vw,34px)}
+.sim-head{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
+.sim-head h3{margin:0;font-size:1.3rem}
+.meters{display:flex;gap:10px;flex-wrap:wrap}
+.meter{background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:14px;padding:8px 16px;text-align:center;min-width:104px}
+.meter .v{font-size:1.25rem;font-weight:900;color:var(--gold2);line-height:1.4;direction:ltr}
+.meter .k{font-size:.75rem;color:var(--muted)}
+.scenario{color:var(--muted);margin:14px 0 0}
+.scenario b{color:var(--ink)}
+.sim-stage{margin-top:20px;display:grid;gap:14px}
+.bubble{border-radius:18px;padding:16px 18px;max-width:88%}
+.bubble.them{background:#26365e;border:1px solid var(--line);justify-self:start;border-start-start-radius:4px}
+.bubble.you{background:rgba(242,181,68,.14);border:1px solid rgba(242,181,68,.45);justify-self:end;border-start-end-radius:4px}
+.bubble .who{font-size:.78rem;color:var(--faint);margin-bottom:2px}
+.bubble .en{font-size:1.05rem;line-height:1.6;display:block}
+.bubble .tr{color:var(--muted);font-size:.9rem}
+.bubble .note{margin-top:8px;font-size:.88rem;color:var(--teal)}
+.sim-choices{display:grid;gap:10px;margin-top:6px}
+.sim-choices .hint{color:var(--muted);font-size:.92rem}
+.choice{text-align:right;background:rgba(255,255,255,.045);border:1px solid var(--line);color:var(--ink);
+  border-radius:16px;padding:15px 18px;min-height:54px;line-height:1.75}
+.choice:hover{border-color:var(--gold)}
+.choice .en{display:block;font-size:1.02rem}
+.choice .fa{color:var(--muted);font-size:.9rem}
+.result{text-align:center;padding:14px 6px 4px}
+.result .big{font-size:clamp(1.6rem,5vw,2.4rem);font-weight:900;color:var(--gold2);direction:ltr;line-height:1.3}
+.result .verdict{font-size:1.15rem;font-weight:800;margin-top:6px}
+.result p{color:var(--muted);max-width:640px;margin:8px auto}
+.score-line{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px 0}
+footer{margin-top:64px;text-align:center;color:var(--faint);font-size:.9rem;border-top:1px solid var(--line);padding-top:26px}
+footer .en{color:var(--muted)}
+@media (max-width:640px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .bubble{max-width:100%}
+  .progress-box{top:6px}
+  .meter{min-width:92px;flex:1}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="kicker">دورهٔ تعاملی زبان انگلیسی کسب‌وکار</span>
+    <h1>THE POWER OF<br>NEGOTIATION</h1>
+    <p class="sub">چطور به انگلیسی مذاکره کنیم و پول بیشتری به دست بیاوریم؟</p>
+    <p class="lead">در این دوره یاد می‌گیرید پیشنهاد تجاری‌تان را حرفه‌ای معرفی کنید، روی قیمت مذاکره کنید،
+      مخالفت طرف مقابل را مدیریت کنید و قرارداد را ببندید — و در پایان، یک مذاکرهٔ واقعی را همین‌جا شبیه‌سازی می‌کنید.</p>
+    <div class="chips">
+      <span class="chip">🎯 <b>مخاطب:</b> مدیران و صاحبان کسب‌وکار</span>
+      <span class="chip">💼 کارشناسان فروش</span>
+      <span class="chip">🧑‍💻 فریلنسرها</span>
+      <span class="chip">🌍 همکاران شرکت‌های خارجی</span>
+    </div>
+    <div class="cta-row">
+      <button class="btn" onclick="document.getElementById('course').scrollIntoView({behavior:'smooth'})">شروع دوره ↓</button>
+      <button class="btn ghost" onclick="document.getElementById('simulation').scrollIntoView({behavior:'smooth'})">رفتن به شبیه‌سازی نهایی</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="n">۷</div><div class="t">ماژول مهارتی</div></div>
+      <div class="stat"><div class="n">۲۸</div><div class="t">عبارت کلیدی مذاکره</div></div>
+      <div class="stat"><div class="n">۷</div><div class="t">تمرین تعاملی</div></div>
+      <div class="stat"><div class="n">۱</div><div class="t">مذاکرهٔ شبیه‌سازی‌شده</div></div>
+    </div>
+  </header>
+
+  <div class="progress-box" role="status" aria-label="پیشرفت دوره">
+    <span class="lbl">پیشرفت شما: <b id="progPct">۰٪</b></span>
+    <div class="bar"><i id="progBar"></i></div>
+    <span class="lbl" id="progTxt">۰ از ۷ تمرین</span>
+  </div>
+
+  <section>
+    <h2>در پایان دوره چه می‌توانید انجام دهید؟</h2>
+    <p class="sec-lead">هفت خروجی عملی؛ هر کدام یک ماژول کوتاه با عبارت‌های آماده، یک گفت‌وگوی نمونه و یک تمرین.</p>
+    <div class="outcomes" id="outcomes"></div>
+  </section>
+
+  <section id="course">
+    <h2>مسیر دوره</h2>
+    <p class="sec-lead">هر ماژول را باز کنید، عبارت‌ها را با دکمهٔ «گوش بده» بشنوید و تکرار کنید، گفت‌وگو را بخوانید و به تمرین پاسخ دهید.</p>
+    <div class="mod-tabs" id="modTabs"></div>
+    <div class="mod-panel" id="modPanel"></div>
+  </section>
+
+  <section id="simulation">
+    <h2>مذاکرهٔ نهایی: از قیمت‌تان دفاع کنید</h2>
+    <p class="sec-lead">شما فریلنسرید و برای یک پروژه <b class="en">$2,000</b> پیشنهاد داده‌اید. مشتری خارجی می‌خواهد قیمت را پایین بیاورد.
+      در هر مرحله بهترین پاسخ انگلیسی را انتخاب کنید؛ انتخاب‌هایتان روی قیمت نهایی و امتیاز مذاکره اثر می‌گذارد.</p>
+    <div class="sim">
+      <div class="sim-head">
+        <h3>🎬 شبیه‌سازی مذاکرهٔ واقعی</h3>
+        <div class="meters">
+          <div class="meter"><div class="v" id="priceVal">$2,000</div><div class="k">قیمت روی میز</div></div>
+          <div class="meter"><div class="v" id="scoreVal">۰</div><div class="k">امتیاز مذاکره</div></div>
+          <div class="meter"><div class="v" id="roundVal">–</div><div class="k">مرحله</div></div>
+        </div>
+      </div>
+      <p class="scenario">مشتری: <b>Sarah</b>، مدیر یک شرکت خارجی. هدف شما: بستن قرارداد با بالاترین قیمت ممکن، بدون از دست دادن مشتری.</p>
+      <div class="sim-stage" id="simStage"></div>
+      <div class="sim-choices" id="simChoices"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="en">THE POWER OF NEGOTIATION</div>
+    <div>نمونهٔ تعاملی دورهٔ مذاکره به زبان انگلیسی — برای مدیران، کارشناسان فروش و فریلنسرها</div>
+  </footer>
+</div>
+
+<script>
+var faNum = function(n){ return String(n).replace(/[0-9]/g, function(d){ return "۰۱۲۳۴۵۶۷۸۹"[d]; }); };
+
+var MODULES = [
+{
+  icon:"🤝", fa:"معرفی پیشنهاد تجاری", en:"Presenting Your Offer",
+  desc:"پیشنهاد را با ارزش شروع کنید، نه با قیمت.",
+  goal:"پیشنهاد تجاری‌تان را طوری معرفی کنید که طرف مقابل اول «ارزش» را ببیند، بعد قیمت را.",
+  phrases:[
+    {en:"I'd like to walk you through our proposal.", fa:"می‌خواهم پیشنهادمان را قدم‌به‌قدم برایتان توضیح دهم.", tag:"شروع ارائه"},
+    {en:"What sets us apart is our experience with international clients.", fa:"چیزی که ما را متمایز می‌کند، تجربه‌مان با مشتریان بین‌المللی است.", tag:"تمایز"},
+    {en:"This package includes everything you need to get started.", fa:"این بسته شامل همهٔ چیزهایی است که برای شروع نیاز دارید.", tag:"ارزش"},
+    {en:"Based on your goals, I recommend the premium plan.", fa:"بر اساس اهداف شما، طرح ویژه را پیشنهاد می‌کنم.", tag:"پیشنهاد"}
+  ],
+  dialogue:[
+    {who:"them", en:"So, what exactly are you offering?", tr:"خب، دقیقاً چه چیزی پیشنهاد می‌دهید؟"},
+    {who:"you", en:"I'd like to walk you through our proposal. It covers design, development, and three months of support.", tr:"می‌خواهم پیشنهادمان را قدم‌به‌قدم توضیح دهم؛ شامل طراحی، توسعه و سه ماه پشتیبانی است."},
+    {who:"them", en:"That sounds comprehensive. Let's see the details.", tr:"جامع به نظر می‌رسد. جزئیات را ببینیم."}
+  ],
+  practice:{
+    q:"مشتری می‌پرسد: <span class='en'>“Why should we choose you?”</span> بهترین پاسخ کدام است؟",
+    opts:[
+      {en:"Because we are cheaper than everyone else.", fa:"چون از همه ارزان‌تر هستیم.", ok:false},
+      {en:"What sets us apart is our experience with international clients.", fa:"تجربهٔ ما با مشتریان بین‌المللی ما را متمایز می‌کند.", ok:true},
+      {en:"I don't know, it's up to you.", fa:"نمی‌دانم، تصمیم با شماست.", ok:false}
+    ],
+    why:"در مذاکره با «ارزش و تمایز» برنده می‌شوید، نه با ارزان بودن. ارزان‌ترین بودن یعنی از همان اول قیمت‌تان را پایین آورده‌اید."
+  }
+},
+{
+  icon:"💰", fa:"مذاکره دربارهٔ قیمت", en:"Negotiating the Price",
+  desc:"قیمت را با اعتمادبه‌نفس بگویید و از آن دفاع کنید.",
+  goal:"قیمت را بدون عذرخواهی اعلام کنید و اگر تخفیف خواستند، در برابرش چیزی بگیرید.",
+  phrases:[
+    {en:"Our total investment for this project is $2,000.", fa:"سرمایه‌گذاری کلی این پروژه ۲٬۰۰۰ دلار است. (به‌جای «هزینه» از «سرمایه‌گذاری» استفاده کنید)", tag:"اعلام قیمت"},
+    {en:"The price reflects the quality and support we provide.", fa:"این قیمت بازتاب کیفیت و پشتیبانی‌ای است که ارائه می‌دهیم.", tag:"دفاع از قیمت"},
+    {en:"I can offer a discount if we extend the contract.", fa:"اگر قرارداد را طولانی‌تر کنیم، می‌توانم تخفیف بدهم.", tag:"معاملهٔ متقابل"},
+    {en:"What's your budget range for this project?", fa:"بازهٔ بودجه‌تان برای این پروژه چقدر است؟", tag:"کشف بودجه"}
+  ],
+  dialogue:[
+    {who:"them", en:"How much will this cost us?", tr:"این چقدر برای ما هزینه دارد؟"},
+    {who:"you", en:"Our total investment for this project is $2,000, including support.", tr:"سرمایه‌گذاری کلی پروژه ۲٬۰۰۰ دلار است، شامل پشتیبانی."},
+    {who:"them", en:"Hmm, that's higher than we expected.", tr:"همم، از چیزی که انتظار داشتیم بالاتر است."},
+    {who:"you", en:"I understand. The price reflects the quality and support we provide.", tr:"درک می‌کنم. این قیمت بازتاب کیفیت و پشتیبانی ماست."}
+  ],
+  practice:{
+    q:"مشتری تخفیف می‌خواهد. حرفه‌ای‌ترین پاسخ کدام است؟",
+    opts:[
+      {en:"Okay, I'll give you 30% off right away.", fa:"باشه، همین حالا ۳۰٪ تخفیف می‌دهم.", ok:false},
+      {en:"No discount. Take it or leave it.", fa:"تخفیف نمی‌دهم؛ یا قبول کنید یا نه.", ok:false},
+      {en:"I can offer a discount if we extend the contract to six months.", fa:"اگر قرارداد را شش‌ماهه کنیم، می‌توانم تخفیف بدهم.", ok:true}
+    ],
+    why:"قانون طلایی مذاکره: هیچ‌وقت رایگان امتیاز ندهید. هر تخفیفی باید در برابر یک امتیاز باشد؛ مثل قرارداد طولانی‌تر یا پرداخت جلوتر."
+  }
+},
+{
+  icon:"📈", fa:"درخواست افزایش حقوق", en:"Asking for a Raise",
+  desc:"با دستاورد حرف بزنید، نه با نیاز شخصی.",
+  goal:"افزایش حقوق را با عدد و دستاورد درخواست کنید؛ مثل یک مذاکرهٔ تجاری، نه یک خواهش.",
+  phrases:[
+    {en:"I'd like to discuss my compensation based on my results.", fa:"می‌خواهم دربارهٔ حقوقم بر اساس نتایج کارم صحبت کنم.", tag:"شروع گفت‌وگو"},
+    {en:"Over the past year, I increased sales by 25%.", fa:"در سال گذشته فروش را ۲۵٪ افزایش دادم.", tag:"دستاورد با عدد"},
+    {en:"Based on market rates, I was expecting a salary of…", fa:"بر اساس نرخ بازار، انتظار حقوقی در حدود … داشتم.", tag:"عدد مشخص"},
+    {en:"What would it take to reach that level?", fa:"برای رسیدن به آن سطح چه چیزی لازم است؟", tag:"اگر نه شنیدید"}
+  ],
+  dialogue:[
+    {who:"you", en:"I'd like to discuss my compensation based on my results this year.", tr:"می‌خواهم دربارهٔ حقوقم بر اساس نتایج امسال صحبت کنم."},
+    {who:"them", en:"Sure. What do you have in mind?", tr:"حتماً. چه چیزی در ذهن دارید؟"},
+    {who:"you", en:"I increased sales by 25% and took on two new markets. Based on market rates, I was expecting a 20% raise.", tr:"فروش را ۲۵٪ بالا بردم و دو بازار جدید گرفتم. بر اساس نرخ بازار، انتظار ۲۰٪ افزایش داشتم."}
+  ],
+  practice:{
+    q:"کدام جمله برای شروع درخواست افزایش حقوق قوی‌تر است؟",
+    opts:[
+      {en:"I really need more money because everything is expensive.", fa:"واقعاً به پول بیشتری نیاز دارم چون همه‌چیز گران شده.", ok:false},
+      {en:"I'd like to discuss my compensation based on my results.", fa:"می‌خواهم دربارهٔ حقوقم بر اساس نتایج کارم صحبت کنم.", ok:true},
+      {en:"Everyone else got a raise, so I should too.", fa:"همه افزایش گرفتند، پس من هم باید بگیرم.", ok:false}
+    ],
+    why:"مدیرها برای «نتیجه» پول می‌دهند، نه برای «نیاز». گفت‌وگو را روی دستاوردهای قابل‌اندازه‌گیری خودتان نگه دارید."
+  }
+},
+{
+  icon:"🛡️", fa:"مدیریت مخالفت طرف مقابل", en:"Handling Objections",
+  desc:"«گران است» پایان مذاکره نیست؛ شروع آن است.",
+  goal:"به مخالفت‌ها بدون حالت دفاعی پاسخ دهید و آن‌ها را به فرصت تبدیل کنید.",
+  phrases:[
+    {en:"I understand your concern. Let me explain the value.", fa:"نگرانی‌تان را درک می‌کنم. اجازه دهید ارزشش را توضیح دهم.", tag:"همدلی اول"},
+    {en:"Compared to what?", fa:"در مقایسه با چه چیزی؟ (گران نسبت به چی؟)", tag:"سؤال کلیدی"},
+    {en:"If price weren't an issue, would this solution work for you?", fa:"اگر قیمت مسئله نبود، این راه‌حل برایتان مناسب بود؟", tag:"جدا کردن اعتراض"},
+    {en:"Many of our clients felt the same way at first.", fa:"بسیاری از مشتریان ما اول همین حس را داشتند.", tag:"اثبات اجتماعی"}
+  ],
+  dialogue:[
+    {who:"them", en:"Honestly, this is too expensive for us.", tr:"راستش این برای ما خیلی گران است."},
+    {who:"you", en:"I understand your concern. If price weren't an issue, would this solution work for you?", tr:"نگرانی‌تان را درک می‌کنم. اگر قیمت مسئله نبود، این راه‌حل برایتان مناسب بود؟"},
+    {who:"them", en:"Yes, the solution itself is exactly what we need.", tr:"بله، خود راه‌حل دقیقاً همان چیزی است که نیاز داریم."},
+    {who:"you", en:"Great — then let's find a payment plan that works for both of us.", tr:"عالی است؛ پس بیایید برنامهٔ پرداختی پیدا کنیم که برای هر دو مناسب باشد."}
+  ],
+  practice:{
+    q:"مشتری می‌گوید: <span class='en'>“It's too expensive.”</span> بهترین واکنش؟",
+    opts:[
+      {en:"I understand your concern. Compared to what?", fa:"نگرانی‌تان را درک می‌کنم. در مقایسه با چه چیزی؟", ok:true},
+      {en:"Sorry, I'll lower the price immediately.", fa:"ببخشید، فوراً قیمت را پایین می‌آورم.", ok:false},
+      {en:"That's not true, our price is fair.", fa:"این درست نیست، قیمت ما منصفانه است.", ok:false}
+    ],
+    why:"اول همدلی، بعد سؤال. «در مقایسه با چه؟» مشتری را وادار می‌کند مبنای مقایسه‌اش را بگوید — و اغلب خودش متوجه می‌شود مقایسه‌اش دقیق نبوده."
+  }
+},
+{
+  icon:"🎯", fa:"متقاعدسازی مشتری", en:"Persuading the Client",
+  desc:"مزیت را به زبان سود مشتری ترجمه کنید.",
+  goal:"به‌جای ویژگی محصول، از نتیجه‌ای حرف بزنید که مشتری به دست می‌آورد.",
+  phrases:[
+    {en:"This will save your team ten hours a week.", fa:"این کار هفته‌ای ده ساعت از وقت تیم‌تان را ذخیره می‌کند.", tag:"سود ملموس"},
+    {en:"Imagine what that means for your bottom line.", fa:"تصور کنید این برای سود نهایی‌تان چه معنایی دارد.", tag:"تصویرسازی"},
+    {en:"Here's what happened when a similar company tried it.", fa:"این اتفاقی است که وقتی یک شرکت مشابه آن را امتحان کرد، افتاد.", tag:"داستان موفقیت"},
+    {en:"The risk is low, but the upside is significant.", fa:"ریسک کم است، اما سود بالقوه قابل‌توجه است.", tag:"کاهش ریسک"}
+  ],
+  dialogue:[
+    {who:"them", en:"Why should we invest in this now?", tr:"چرا باید همین حالا روی این سرمایه‌گذاری کنیم؟"},
+    {who:"you", en:"This will save your team ten hours a week. Imagine what that means for your bottom line over a year.", tr:"این هفته‌ای ده ساعت از وقت تیم‌تان را ذخیره می‌کند. تصور کنید در طول یک سال برای سودتان چه معنایی دارد."},
+    {who:"them", en:"When you put it that way, it makes sense.", tr:"وقتی این‌طور می‌گویید، منطقی به نظر می‌رسد."}
+  ],
+  practice:{
+    q:"کدام جمله مشتری را بیشتر متقاعد می‌کند؟",
+    opts:[
+      {en:"Our software has many advanced features.", fa:"نرم‌افزار ما ویژگی‌های پیشرفتهٔ زیادی دارد.", ok:false},
+      {en:"This will save your team ten hours a week.", fa:"این هفته‌ای ده ساعت از وقت تیم‌تان را ذخیره می‌کند.", ok:true},
+      {en:"We worked very hard on this product.", fa:"ما روی این محصول خیلی سخت کار کردیم.", ok:false}
+    ],
+    why:"مشتری ویژگی نمی‌خرد؛ نتیجه می‌خرد. هر ویژگی را به یک سود ملموس و قابل‌اندازه‌گیری ترجمه کنید."
+  }
+},
+{
+  icon:"✍️", fa:"بستن قرارداد", en:"Closing the Deal",
+  desc:"مذاکرهٔ خوب با یک «بله» روشن تمام می‌شود.",
+  goal:"بدون فشار آوردن، مشتری را به تصمیم و امضا برسانید.",
+  phrases:[
+    {en:"Shall we move forward with the agreement?", fa:"با قرارداد جلو برویم؟", tag:"سؤال بستن"},
+    {en:"I can have the contract ready by tomorrow.", fa:"می‌توانم قرارداد را تا فردا آماده کنم.", tag:"گام بعدی"},
+    {en:"If we sign this week, I can lock in this price.", fa:"اگر این هفته امضا کنیم، می‌توانم همین قیمت را ثابت نگه دارم.", tag:"فوریت ملایم"},
+    {en:"Let's summarize what we've agreed on.", fa:"بیایید آنچه را توافق کرده‌ایم جمع‌بندی کنیم.", tag:"جمع‌بندی"}
+  ],
+  dialogue:[
+    {who:"you", en:"Let's summarize what we've agreed on: full package, $2,000, starting next Monday.", tr:"جمع‌بندی کنیم: بستهٔ کامل، ۲٬۰۰۰ دلار، شروع از دوشنبهٔ آینده."},
+    {who:"them", en:"That works for us.", tr:"برای ما مناسب است."},
+    {who:"you", en:"Perfect. I can have the contract ready by tomorrow. Shall we move forward?", tr:"عالی. قرارداد را تا فردا آماده می‌کنم. جلو برویم؟"},
+    {who:"them", en:"Yes, let's do it.", tr:"بله، انجامش دهیم."}
+  ],
+  practice:{
+    q:"مذاکره خوب پیش رفته و مشتری راضی است. قدم درست بعدی؟",
+    opts:[
+      {en:"Take your time, think about it for a few weeks.", fa:"عجله نکنید، چند هفته فکر کنید.", ok:false},
+      {en:"Let's summarize what we've agreed on. Shall we move forward?", fa:"توافق‌ها را جمع‌بندی کنیم. جلو برویم؟", ok:true},
+      {en:"So… do you maybe want to buy?", fa:"خب… شاید بخواهید بخرید؟", ok:false}
+    ],
+    why:"بستن قرارداد یعنی جمع‌بندی توافق‌ها + یک سؤال روشن برای گام بعدی. تردید شما، تردید مشتری می‌شود."
+  }
+},
+{
+  icon:"🗓️", fa:"مدیریت جلسات کاری", en:"Running Business Meetings",
+  desc:"جلسه را شما هدایت کنید، نه اتفاق‌ها.",
+  goal:"جلسه را با دستور کار شروع کنید، بحث را نگه دارید و با تصمیم و مسئول مشخص تمام کنید.",
+  phrases:[
+    {en:"Let's get started. Today's agenda has three items.", fa:"شروع کنیم. دستور جلسهٔ امروز سه مورد دارد.", tag:"شروع جلسه"},
+    {en:"Let's stay focused on the main issue.", fa:"بیایید روی موضوع اصلی متمرکز بمانیم.", tag:"کنترل بحث"},
+    {en:"To wrap up, we've decided to move forward.", fa:"برای جمع‌بندی، تصمیم گرفتیم جلو برویم.", tag:"جمع‌بندی"},
+    {en:"I'll send a summary with action items by email.", fa:"خلاصه را همراه با وظایف مشخص با ایمیل می‌فرستم.", tag:"پیگیری"}
+  ],
+  dialogue:[
+    {who:"you", en:"Let's get started. Today's agenda has three items: budget, timeline, and responsibilities.", tr:"شروع کنیم. دستور امروز سه مورد است: بودجه، زمان‌بندی و مسئولیت‌ها."},
+    {who:"them", en:"Before that, can we talk about the new office?", tr:"قبل از آن، می‌توانیم دربارهٔ دفتر جدید صحبت کنیم؟"},
+    {who:"you", en:"Good point — let's add it at the end. First, the budget.", tr:"نکتهٔ خوبی است؛ آخر جلسه اضافه‌اش می‌کنیم. اول بودجه."}
+  ],
+  practice:{
+    q:"بحث جلسه از موضوع اصلی منحرف شده. چه می‌گویید؟",
+    opts:[
+      {en:"Let's stay focused on the main issue; we can discuss that afterwards.", fa:"روی موضوع اصلی بمانیم؛ آن را بعداً بحث می‌کنیم.", ok:true},
+      {en:"Okay, let's talk about everything at once.", fa:"باشه، دربارهٔ همه‌چیز هم‌زمان صحبت کنیم.", ok:false},
+      {en:"This meeting is a waste of time.", fa:"این جلسه اتلاف وقت است.", ok:false}
+    ],
+    why:"مدیر جلسه با احترام بحث را به مسیر برمی‌گرداند و موضوع‌های فرعی را برای بعد نگه می‌دارد — بدون اینکه کسی را ناراحت کند."
+  }
+}
+];
+
+var SIM = [
+  { them:{en:"Thanks for the proposal. But honestly, $2,000 is more than we budgeted. Can you do it for $1,200?",
+          tr:"ممنون از پیشنهاد. اما راستش ۲٬۰۰۰ دلار بیشتر از بودجهٔ ماست. می‌توانید با ۱٬۲۰۰ دلار انجامش دهید؟"},
+    choices:[
+      {en:"Okay, $1,200 works for me.", fa:"قبول می‌کنم و قیمت را پایین می‌آورم.", price:1200, score:0,
+       note:"امتیاز رایگان دادید. مشتری فهمید قیمت اول واقعی نبوده و باز هم چانه خواهد زد."},
+      {en:"I understand. May I ask what's included in that budget? Our price covers design, development, and three months of support.",
+       fa:"همدلی می‌کنم و ارزش بسته را یادآوری می‌کنم.", price:2000, score:25,
+       note:"عالی! به‌جای دفاع، ارزش را دوباره روی میز گذاشتید و سؤال پرسیدید."},
+      {en:"No. $2,000 is my final price, take it or leave it.",
+       fa:"قاطعانه رد می‌کنم؛ یا همین قیمت یا هیچ.", price:2000, score:8,
+       note:"قیمت حفظ شد، اما لحن تند اعتماد را کم می‌کند. مشتری ممکن است برود."}
+    ]},
+  { them:{en:"Another freelancer offered us $1,400 for the same work. Why should we pay more?",
+          tr:"یک فریلنسر دیگر همین کار را با ۱٬۴۰۰ دلار پیشنهاد داده. چرا باید بیشتر پرداخت کنیم؟"},
+    choices:[
+      {en:"Then you should probably go with them.", fa:"پس احتمالاً بهتر است با همان‌ها کار کنید.", price:2000, score:2,
+       note:"مذاکره را عملاً تمام کردید. مشتری ارزان‌تر را انتخاب می‌کند."},
+      {en:"What sets us apart is our experience with international clients — and we guarantee delivery in two weeks, with support included.",
+       fa:"تمایز و ضمانت تحویل را برجسته می‌کنم.", price:2000, score:25,
+       note:"دقیقاً درست: مقایسه را از «قیمت» به «ارزش و اطمینان» بردید."},
+      {en:"I can match $1,400 if that helps.", fa:"قیمت رقیب را قبول می‌کنم تا کار را از دست ندهم.", price:1400, score:5,
+       note:"وارد جنگ قیمت شدید؛ در جنگ قیمت همیشه یک نفر ارزان‌تر پیدا می‌شود."}
+    ]},
+  { them:{en:"Alright, I see the value. But our maximum budget this month is $1,700. Can you meet us there?",
+          tr:"باشد، ارزشش را می‌بینم. اما حداکثر بودجهٔ این ماه ما ۱٬۷۰۰ دلار است. می‌توانید تا آنجا پایین بیایید؟"},
+    choices:[
+      {en:"Deal — $1,700 it is.", fa:"بدون هیچ شرطی قبول می‌کنم.", price:1700, score:10,
+       note:"قرارداد بسته شد، اما امتیاز را رایگان دادید؛ می‌توانستید در برابرش چیزی بگیرید."},
+      {en:"I can do $1,700 if we sign a three-month support contract and pay 50% upfront.",
+       fa:"در برابر تخفیف، قرارداد پشتیبانی و پیش‌پرداخت می‌گیرم.", price:1700, score:25,
+       note:"مذاکرهٔ حرفه‌ای یعنی همین: هر امتیاز، در برابر یک امتیاز. درآمدتان حتی بیشتر شد."},
+      {en:"Sorry, I can't go below $2,000 at all.", fa:"اصلاً پایین نمی‌آیم.", price:2000, score:6,
+       note:"انعطاف صفر، ریسک از دست دادن مشتری را بالا می‌برد؛ او به سقف بودجه‌اش رسیده بود."}
+    ]},
+  { them:{en:"That could work. But we need it delivered in ten days instead of two weeks. Is that possible?",
+          tr:"می‌تواند جواب دهد. اما لازم داریم در ده روز تحویل شود، نه دو هفته. ممکن است؟"},
+    choices:[
+      {en:"Sure, no problem at all!", fa:"بدون هیچ شرطی قبول می‌کنم.", price:null, score:8,
+       note:"تحویل سریع‌تر یعنی فشار بیشتر روی شما؛ این هم یک امتیاز است و باید قیمت داشته باشد."},
+      {en:"I can deliver in ten days. For the rush timeline, we'd add a $200 priority fee — or keep two weeks at the agreed price.",
+       fa:"دو گزینه می‌دهم: سریع‌تر با هزینهٔ اولویت، یا زمان عادی با همان قیمت.", price:200, score:25,
+       note:"فوق‌العاده! درخواست مشتری را به گزینهٔ پولی تبدیل کردید و انتخاب را به او دادید."},
+      {en:"Ten days is impossible. Forget it.", fa:"رد می‌کنم و بحث را می‌بندم.", price:null, score:3,
+       note:"«نه»ی خشک، درِ مذاکره را می‌بندد. همیشه یک گزینهٔ جایگزین پیشنهاد دهید."}
+    ]},
+  { them:{en:"Okay, let's go with the priority delivery. What's the next step?",
+          tr:"باشد، با تحویل اولویت‌دار جلو می‌رویم. قدم بعدی چیست؟"},
+    choices:[
+      {en:"I'll think about it and let you know next week.", fa:"تصمیم را به هفتهٔ آینده موکول می‌کنم.", price:null, score:0,
+       note:"مشتری آمادهٔ امضا بود و شما مکث کردید؛ در این فاصله رقیب برمی‌گردد."},
+      {en:"Let's summarize what we've agreed on, and I'll send the contract today. Shall we move forward?",
+       fa:"توافق را جمع‌بندی می‌کنم و قرارداد را امروز می‌فرستم.", price:null, score:25,
+       note:"بستن قرارداد یعنی همین: جمع‌بندی + گام بعدی روشن، همان لحظه‌ای که مشتری آماده است."},
+      {en:"Great! So… you will pay, right?", fa:"با تردید می‌پرسم که حتماً پرداخت می‌کنید؟", price:null, score:5,
+       note:"تردید در لحظهٔ بستن، اعتماد مشتری را سست می‌کند."}
+    ]}
+];
+
+var current = 0, completed = {}, answered = {};
+var simRound = -1, simPrice = 2000, simScore = 0;
+
+function speak(text){
+  try{
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-US"; u.rate = 0.92;
+    speechSynthesis.cancel(); speechSynthesis.speak(u);
+  }catch(e){}
+}
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;"); }
+
+document.getElementById("outcomes").innerHTML = MODULES.map(function(m,i){
+  return '<div class="outcome"><div class="ic">'+m.icon+'</div><h3>'+faNum(i+1)+'. '+m.fa+'</h3><p>'+m.desc+'</p></div>';
+}).join("");
+
+function renderTabs(){
+  document.getElementById("modTabs").innerHTML = MODULES.map(function(m,i){
+    return '<button class="mod-tab'+(i===current?" active":"")+(completed[i]?" completed":"")+'" onclick="openModule('+i+')">'
+      + '<span class="done">✓</span><span class="num">ماژول '+faNum(i+1)+'</span>'
+      + '<span class="ttl">'+m.icon+' '+m.fa+'</span>'
+      + '<span class="en-t en">'+m.en+'</span></button>';
+  }).join("");
+}
+
+function openModule(i){
+  current = i; renderTabs(); renderPanel();
+  document.getElementById("modPanel").scrollIntoView({behavior:"smooth", block:"nearest"});
+}
+
+function renderPanel(){
+  var m = MODULES[current];
+  var phrases = m.phrases.map(function(p){
+    return '<div class="phrase"><div class="en-line en">'+esc(p.en)+'</div>'
+      + '<div class="fa-line">'+p.fa+'</div>'
+      + '<div class="row"><span class="tag">'+p.tag+'</span>'
+      + '<button class="listen" onclick="speak(this.dataset.t)" data-t="'+esc(p.en)+'">🔊 گوش بده</button></div></div>';
+  }).join("");
+  var dlg = m.dialogue.map(function(t){
+    var you = t.who==="you";
+    return '<div class="turn"><div class="avatar '+(you?"you":"them")+'">'+(you?"شما":"او")+'</div>'
+      + '<div><div class="who">'+(you?"شما":"طرف مقابل")+'</div>'
+      + '<div class="say"><span class="en">'+esc(t.en)+'</span> '
+      + '<button class="listen" style="padding:2px 12px;min-height:36px" onclick="speak(this.dataset.t)" data-t="'+esc(t.en)+'">🔊</button></div>'
+      + '<div class="tr">'+t.tr+'</div></div></div>';
+  }).join("");
+  var opts = m.practice.opts.map(function(o,j){
+    var cls = "opt", dis = "";
+    if(answered[current] !== undefined){
+      dis = " disabled";
+      if(o.ok) cls += " correct";
+      else if(answered[current] === j) cls += " wrong";
+    }
+    return '<button class="'+cls+'"'+dis+' onclick="answer('+j+')"><span class="en">'+esc(o.en)+'</span><br><span style="color:var(--muted);font-size:.9rem">'+o.fa+'</span></button>';
+  }).join("");
+  var fb = "";
+  if(answered[current] !== undefined){
+    var right = m.practice.opts[answered[current]].ok;
+    fb = '<div class="feedback show '+(right?"ok":"no")+'">'
+      + (right ? "✅ آفرین! پاسخ درست است. " : "❌ پاسخ درست گزینهٔ سبز است. ")
+      + m.practice.why + '</div>';
+  }
+  document.getElementById("modPanel").innerHTML =
+      '<h3>'+m.icon+' ماژول '+faNum(current+1)+' — '+m.fa+'</h3>'
+    + '<div class="en" style="color:var(--faint)">'+m.en+'</div>'
+    + '<p class="goal"><b>هدف ماژول:</b> '+m.goal+'</p>'
+    + '<h4 class="sub-h">💬 عبارت‌های کلیدی — بشنوید و با صدای بلند تکرار کنید</h4>'
+    + '<div class="phrases">'+phrases+'</div>'
+    + '<h4 class="sub-h">🎭 گفت‌وگوی نمونه</h4>'
+    + '<div class="dialogue">'+dlg+'</div>'
+    + '<h4 class="sub-h">✏️ تمرین</h4>'
+    + '<div class="practice"><p class="q">'+m.practice.q+'</p><div class="opts">'+opts+'</div>'+fb+'</div>'
+    + '<div class="next-row">'
+    +   '<button class="nav-btn" '+(current===0?"disabled":"")+' onclick="openModule('+(current-1)+')">→ ماژول قبلی</button>'
+    +   (current < MODULES.length-1
+        ? '<button class="nav-btn primary" onclick="openModule('+(current+1)+')">ماژول بعدی ←</button>'
+        : '<button class="nav-btn primary" onclick="document.getElementById(\'simulation\').scrollIntoView({behavior:\'smooth\'})">رفتن به شبیه‌سازی نهایی 🎬</button>')
+    + '</div>';
+}
+
+function answer(j){
+  if(answered[current] !== undefined) return;
+  answered[current] = j;
+  if(MODULES[current].practice.opts[j].ok) completed[current] = true;
+  renderTabs(); renderPanel(); updateProgress();
+}
+
+function updateProgress(){
+  var done = Object.keys(answered).length;
+  var pct = Math.round(done / MODULES.length * 100);
+  document.getElementById("progBar").style.width = pct + "%";
+  document.getElementById("progPct").textContent = faNum(pct) + "٪";
+  document.getElementById("progTxt").textContent = faNum(done) + " از " + faNum(MODULES.length) + " تمرین";
+}
+
+function money(n){ return "$" + n.toLocaleString("en-US"); }
+function renderMeters(){
+  document.getElementById("priceVal").textContent = money(simPrice);
+  document.getElementById("scoreVal").textContent = faNum(simScore);
+  document.getElementById("roundVal").textContent =
+    simRound < 0 ? "–" : faNum(Math.min(simRound+1, SIM.length)) + " / " + faNum(SIM.length);
+}
+function bubble(who, en, tr, note){
+  var you = who === "you";
+  return '<div class="bubble '+(you?"you":"them")+'"><div class="who">'+(you?"شما":"Sarah — مشتری")+'</div>'
+    + '<span class="en">'+esc(en)+'</span>'
+    + (tr ? '<div class="tr">'+tr+'</div>' : '')
+    + (note ? '<div class="note">💡 '+note+'</div>' : '')
+    + '</div>';
+}
+function startSim(){
+  simRound = 0; simPrice = 2000; simScore = 0;
+  document.getElementById("simStage").innerHTML = "";
+  showRound();
+}
+function showRound(){
+  renderMeters();
+  var r = SIM[simRound];
+  document.getElementById("simStage").insertAdjacentHTML("beforeend", bubble("them", r.them.en, r.them.tr));
+  document.getElementById("simChoices").innerHTML =
+    '<div class="hint">پاسخ شما چیست؟ بهترین جمله را انتخاب کنید:</div>'
+    + r.choices.map(function(c,j){
+        return '<button class="choice" onclick="choose('+j+')"><span class="en">'+esc(c.en)+'</span><span class="fa">'+c.fa+'</span></button>';
+      }).join("");
+  var stage = document.getElementById("simStage");
+  stage.lastElementChild.scrollIntoView({behavior:"smooth", block:"nearest"});
+}
+function choose(j){
+  var c = SIM[simRound].choices[j];
+  simScore += c.score;
+  if(c.price !== null){
+    if(simRound === 3) simPrice += c.price;
+    else simPrice = c.price;
+  }
+  document.getElementById("simStage").insertAdjacentHTML("beforeend", bubble("you", c.en, c.fa, c.note));
+  document.getElementById("simChoices").innerHTML = "";
+  simRound++;
+  renderMeters();
+  if(simRound < SIM.length){
+    document.getElementById("simChoices").innerHTML =
+      '<button class="btn" style="justify-self:center" onclick="showRound()">ادامهٔ مذاکره ←</button>';
+  } else {
+    finishSim();
+  }
+  var stage = document.getElementById("simStage");
+  stage.lastElementChild.scrollIntoView({behavior:"smooth", block:"nearest"});
+}
+function finishSim(){
+  renderMeters();
+  var verdict, text;
+  if(simScore >= 100){
+    verdict = "🏆 مذاکره‌کنندهٔ حرفه‌ای!";
+    text = "قیمت را با ارزش دفاع کردید، هر امتیاز را در برابر امتیاز دادید و قرارداد را همان لحظه بستید. این دقیقاً همان مهارتی است که در دوره تمرین می‌کنید.";
+  } else if(simScore >= 65){
+    verdict = "👏 مذاکرهٔ خوبی بود!";
+    text = "قرارداد بسته شد و بخش زیادی از قیمت حفظ شد. با تمرین عبارت‌های دوره، دفعهٔ بعد امتیازهای بیشتری می‌گیرید.";
+  } else if(simScore >= 35){
+    verdict = "🤝 قرارداد بسته شد، اما ارزان‌تر از چیزی که می‌توانست باشد.";
+    text = "چند بار امتیاز رایگان دادید. در دوره یاد می‌گیرید چطور «نه» بگویید بدون اینکه مشتری را از دست بدهید.";
+  } else {
+    verdict = "📉 این مذاکره به نفع مشتری تمام شد.";
+    text = "قیمت خیلی پایین آمد یا مشتری از دست رفت. نگران نباشید — دقیقاً برای همین این دوره ساخته شده است. ماژول‌ها را مرور کنید و دوباره تلاش کنید.";
+  }
+  document.getElementById("simChoices").innerHTML =
+    '<div class="result">'
+    + '<div class="big">'+money(simPrice)+'</div>'
+    + '<div>قیمت نهایی قرارداد شما</div>'
+    + '<div class="verdict">'+verdict+'</div>'
+    + '<p>'+text+'</p>'
+    + '<div class="score-line">'
+    +   '<span class="chip">امتیاز مذاکره: <b>'+faNum(simScore)+' از '+faNum(125)+'</b></span>'
+    +   '<span class="chip">قیمت شروع: <b class="en">$2,000</b></span>'
+    + '</div>'
+    + '<button class="btn" onclick="startSim()">🔄 مذاکرهٔ دوباره</button>'
+    + '</div>';
+}
+
+renderTabs(); renderPanel(); updateProgress(); renderMeters();
+document.getElementById("simChoices").innerHTML =
+  '<button class="btn" style="justify-self:center" onclick="startSim()">🎬 شروع مذاکره</button>';
+</script>
+</body>
+</html>

@@ -1,0 +1,510 @@
+{
+ "age_groups": [
+  {
+   "desc": "شروع زبان با بازی، داستان و فعالیت؛ بدون اضطراب و حفظ‌کردن.",
+   "id": "kids4_7",
+   "title": "🧸 خردسالان (۴ تا ۷ سال)"
+  },
+  {
+   "desc": "مکالمه‌محور و جمله‌ساز؛ کودک از همان اول حرف می‌زند.",
+   "id": "kids8_11",
+   "title": "🎒 کودکان (۸ تا ۱۱ سال)"
+  },
+  {
+   "desc": "انگلیسی کاربردی برای مدرسه، آینده و آزمون‌ها.",
+   "id": "teens",
+   "title": "🚀 نوجوانان (۱۲ تا ۱۷ سال)"
+  },
+  {
+   "desc": "مکالمهٔ کاربردی برای کار، سفر، مهاجرت و آزمون‌های زبان.",
+   "id": "adults",
+   "title": "🎓 بزرگسالان"
+  }
+ ],
+ "courses": [
+  {
+   "id": "bigfun",
+   "title": "BIGFUN",
+   "price": "۱٬۸۶۰٬۰۰۰ تومان",
+   "age_group": "kids4_7",
+   "modes": [
+    "inperson"
+   ],
+   "desc": "دورهٔ خردسالان؛ شروع زبان با بازی و فعالیت.",
+   "url": "https://neeksegal.com/product/bigfun/",
+   "age": "۴ تا ۷ سال",
+   "level": "مقدماتی – پیش‌دبستان",
+   "sessions": "۲۴ جلسهٔ ۶۰ دقیقه‌ای",
+   "mode_text": "حضوری"
+  },
+  {
+   "id": "phonics",
+   "title": "PHONICS",
+   "price": "۱٬۹۸۵٬۰۰۰ تومان",
+   "age_group": "kids4_7",
+   "modes": [
+    "inperson"
+   ],
+   "desc": "آموزش صداها و خواندن برای خردسالان.",
+   "url": "https://neeksegal.com/product/phonics/",
+   "age": "۴ تا ۷ سال",
+   "mode_text": "حضوری"
+  },
+  {
+   "id": "super-safari",
+   "title": "SUPER SAFARI",
+   "price": "۱٬۷۴۰٬۰۰۰ تومان",
+   "age_group": "kids4_7",
+   "modes": [
+    "inperson"
+   ],
+   "desc": "دورهٔ خردسالان با داستان و بازی.",
+   "url": "https://neeksegal.com/product/super-safari/",
+   "age": "۴ تا ۷ سال",
+   "mode_text": "حضوری"
+  },
+  {
+   "id": "ff-starter",
+   "title": "Family and Friends Starter",
+   "price": "۲٬۰۷۱٬۰۰۰ تومان",
+   "age_group": "kids8_11",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "شروع مکالمهٔ کودکان با مجموعهٔ Family and Friends.",
+   "url": "https://neeksegal.com/product/family-and-friends-starter/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "ff1",
+   "title": "Family and Friends 1",
+   "price": "۲٬۱۰۳٬۰۰۰ تومان",
+   "age_group": "kids8_11",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/family-and-friends-1/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "ff2",
+   "title": "Family and Friends 2",
+   "price": "۲٬۱۲۷٬۰۰۰ تومان",
+   "age_group": "kids8_11",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/family-and-friends-2/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "first-friends-1",
+   "title": "First Friends 1",
+   "price": "۱٬۹۱۸٬۰۰۰ تومان",
+   "age_group": "kids8_11",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/first-friends-1/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "first-friends-2",
+   "title": "First Friends 2",
+   "price": "۱٬۹۸۵٬۰۰۰ تومان",
+   "age_group": "kids8_11",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/first-friends-2/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "first-friends-3",
+   "title": "First Friends 3",
+   "price": "۲٬۰۲۴٬۰۰۰ تومان",
+   "age_group": "kids8_11",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/first-friends-3/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "ff3",
+   "title": "Family and Friends 3",
+   "price": "۲٬۱۷۷٬۰۰۰ تومان",
+   "age_group": "teens",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/family-and-friends-3/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "ff4",
+   "title": "Family and Friends 4",
+   "price": "۲٬۲۱۸٬۰۰۰ تومان",
+   "age_group": "teens",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/family-and-friends-4/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "ff5",
+   "title": "Family and Friends 5",
+   "price": "۲٬۲۵۹٬۰۰۰ تومان",
+   "age_group": "teens",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/family-and-friends-5/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "ff6",
+   "title": "Family and Friends 6",
+   "price": "۲٬۳۲۱٬۰۰۰ تومان",
+   "age_group": "teens",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/family-and-friends-6/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "aef-starter",
+   "title": "American English File Starter",
+   "price": "۲٬۷۴۸٬۰۰۰ تومان",
+   "age_group": "adults",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "شروع انگلیسی بزرگسالان از پایه.",
+   "url": "https://neeksegal.com/product/american-english-file-starter/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "aef1",
+   "title": "American English File 1",
+   "price": "۲٬۷۹۴٬۰۰۰ تومان",
+   "age_group": "adults",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/aef-1/",
+   "age": "بزرگسالان",
+   "level": "A1",
+   "sessions": "۳۰ جلسه، ۲ جلسهٔ ۹۰ دقیقه‌ای در هفته",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "aef2",
+   "title": "American English File 2",
+   "price": "۲٬۸۵۳٬۰۰۰ تومان",
+   "age_group": "adults",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/aef-2/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "aef3",
+   "title": "American English File 3",
+   "price": "۲٬۹۱۴٬۰۰۰ تومان",
+   "age_group": "adults",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/aef-3/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "aef4",
+   "title": "American English File 4",
+   "price": "۳٬۱۳۴٬۰۰۰ تومان",
+   "age_group": "adults",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/aef-4/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "aef5",
+   "title": "AEF 5 Accessories",
+   "price": "۳٬۱۳۴٬۰۰۰ تومان",
+   "age_group": "adults",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "conversation",
+   "title": "دورهٔ مکالمهٔ انگلیسی",
+   "price": "۲٬۷۸۰٬۰۰۰ تومان",
+   "age_group": "adults",
+   "modes": [
+    "inperson",
+    "online"
+   ],
+   "desc": "تمرکز بر مکالمهٔ کاربردی روزمره و کاری.",
+   "url": "https://neeksegal.com/product/دورهٔ-مکالمهٔ-انگلیسی/",
+   "mode_text": "حضوری، آنلاین"
+  },
+  {
+   "id": "ielts",
+   "title": "آمادگی آزمون آیلتس (IELTS)",
+   "price": "۵٬۰۰۰٬۰۰۰ تومان",
+   "age_group": "exam",
+   "modes": [
+    "inperson",
+    "online",
+    "offline"
+   ],
+   "desc": "آمادگی تخصصی آیلتس؛ فشرده و غیرفشرده.",
+   "url": "https://neeksegal.com/product/آمادگی-آزمون-آیلتس-ielts/",
+   "level": "B1 به بالا",
+   "sessions": "۲۰ جلسه",
+   "mode_text": "حضوری، آنلاین، آفلاین"
+  },
+  {
+   "id": "toefl",
+   "title": "آمادگی آزمون تافل (TOEFL)",
+   "price": "۳٬۶۰۰٬۰۰۰ تومان",
+   "age_group": "exam",
+   "modes": [
+    "inperson",
+    "online",
+    "offline"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/آمادگی-آزمون-تافل-toefl/",
+   "mode_text": "حضوری، آنلاین، آفلاین"
+  },
+  {
+   "id": "cambridge",
+   "title": "آمادگی آزمون کمبریج (Cambridge)",
+   "price": "۳٬۹۰۰٬۰۰۰ تومان",
+   "age_group": "exam",
+   "modes": [
+    "inperson",
+    "online",
+    "offline"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/آمادگی-آزمون-کمبریج-cambridge/",
+   "mode_text": "حضوری، آنلاین، آفلاین"
+  },
+  {
+   "id": "pte",
+   "title": "آمادگی آزمون PTE",
+   "price": "۳٬۶۰۰٬۰۰۰ تومان",
+   "age_group": "exam",
+   "modes": [
+    "inperson",
+    "online",
+    "offline"
+   ],
+   "desc": "",
+   "url": "https://neeksegal.com/product/آمادگی-آزمون-pte/",
+   "mode_text": "حضوری، آنلاین، آفلاین"
+  },
+  {
+   "id": "ttc",
+   "title": "دورهٔ تربیت مدرس (TTC)",
+   "price": "۴٬۵۰۰٬۰۰۰ تومان",
+   "age_group": "flagship",
+   "modes": [
+    "inperson",
+    "online",
+    "offline"
+   ],
+   "desc": "تربیت مدرس زبان انگلیسی.",
+   "url": "https://neeksegal.com/product/دورهٔ-تربیت-مدرس-ttc/",
+   "mode_text": "حضوری، آنلاین، آفلاین"
+  }
+ ],
+ "faq": [
+  {
+   "a": "نه؛ مشاورهٔ اولیه و تعیین سطح رایگان است. از منوی ربات «مشاورهٔ رایگان» را بزنید تا کارشناسان با شما تماس بگیرند.",
+   "q": "مشاوره و تعیین سطح هزینه دارد؟"
+  },
+  {
+   "a": "هر سه روش را داریم: حضوری در آموزشگاه (جنت‌آباد)، آنلاینِ زنده و آفلاین با ویدیوهای ضبط‌شده در پنل شخصی. هر سه یک سرفصل و یک استاندارد دارند.",
+   "q": "کلاس‌ها حضوری است یا آنلاین؟"
+  },
+  {
+   "a": "از ۴ سال به بالا؛ دوره‌ها برای خردسالان، کودکان، نوجوانان و بزرگسالان جدا طراحی شده‌اند.",
+   "q": "از چه سنی می‌شود ثبت‌نام کرد؟"
+  },
+  {
+   "a": "سه قدم ساده: ۱) مشاورهٔ رایگان ۲) تعیین سطح ۳) ثبت‌نام در دورهٔ متناسب با سطح، هدف و روش دلخواهتان. از همین ربات درخواستتان را ثبت کنید تا برایتان هماهنگ کنیم.",
+   "q": "چطور ثبت‌نام کنم؟"
+  },
+  {
+   "a": "شهریه بر اساس دوره، سطح و روش آموزش متفاوت است. در بخش «دوره‌ها» قیمت دوره‌های ویژه را می‌بینید و برای شهریهٔ دقیق کلاس متناسب با خودتان، مشاورهٔ رایگان بگیرید.",
+   "q": "شهریهٔ دوره‌ها چقدر است؟"
+  },
+  {
+   "a": "تهران، جنت‌آباد مرکزی، خیابان مخبری (۳۵ متری گلستان)، بین شاهین و ۱۶ متری دوم جنوبی، پلاک ۲۵۲.",
+   "q": "آموزشگاه کجاست؟"
+  }
+ ],
+ "free_courses": [
+  {
+   "desc": "پنج درس کوتاه آفلاین؛ پنجاه عبارتی که انگلیسی‌زبان‌ها هر روز می‌گویند و در کتاب‌های درسی کمتر می‌بینید.",
+   "id": "free1",
+   "title": "۵۰ عبارت روزمره که واقعاً به کارتان می‌آیند",
+   "url": "https://neeksegal.com/product/50-phrases/",
+   "price": "رایگان"
+  },
+  {
+   "desc": "چهار درس کوتاه آفلاین روی صداهایی که بیشترین سوءتفاهم را در مکالمه می‌سازند.",
+   "id": "free2",
+   "title": "تلفظ: پنج صدایی که فارسی‌زبان‌ها اشتباه می‌گویند",
+   "url": "https://neeksegal.com/product/تلفظ-پنج-صدایی-که-فارسی‌زبان‌ها-اشتباه-می‌گویند/",
+   "price": "رایگان"
+  },
+  {
+   "desc": "سه درس آفلاین برای ساختن یک معرفی کوتاه و طبیعی؛ مناسب مصاحبه، کلاس و سفر.",
+   "id": "free3",
+   "title": "چطور خودتان را به انگلیسی معرفی کنید",
+   "url": "https://neeksegal.com/product/چطور-خودتان-را-به-انگلیسی-معرفی-کنید/",
+   "price": "رایگان"
+  }
+ ],
+ "institute": {
+  "about": "نیک‌سگال از سال ۱۳۹۴ در غرب تهران (جنت‌آباد) آموزش زبان انگلیسی را با تمرکز بر مکالمهٔ واقعی برگزار می‌کند؛ حضوری، آنلاین و آفلاین، با یک سرفصل و یک استاندارد واحد. از روز اول مسیر یادگیری‌تان شفاف است: می‌دانید در چه سطحی هستید، چند جلسه پیش رو دارید و پایان دوره به کجا می‌رسید.",
+  "address": "تهران، جنت‌آباد مرکزی، خیابان مخبری (۳۵ متری گلستان)، بین شاهین و ۱۶ متری دوم جنوبی، پلاک ۲۵۲",
+  "hours": "شنبه تا پنجشنبه، ۹ صبح تا ۹ شب",
+  "instagram": "https://instagram.com/neek_segall",
+  "manager_quote": "«از سال ۱۳۹۴، مسئول یادگیری زبان‌آموزان هستیم، نه فقط برگزاری کلاس‌ها.» — فرزانه احمدی، مدیر آموزشگاه",
+  "mobile": "09202420115",
+  "name": "آکادمی زبان نیک‌سگال",
+  "phones": [
+   "02128428272",
+   "02146134031"
+  ],
+  "tagline": "زبان انگلیسی را کاربردی یاد بگیرید، نه فقط حفظ کنید.",
+  "telegram_channel": "https://t.me/NeekSegal",
+  "website": "https://neeksegal.com",
+  "email": "info@neeksegal.com",
+  "shop": "https://neeksegal.com/shop/",
+  "blog": "https://neeksegal.com/blog/",
+  "panel": "https://neeksegalacademy.ir/",
+  "register": "https://neeksegalacademy.ir/Start.aspx",
+  "booklets": "https://neeksegal.com/product-category/booklet/",
+  "level_test": "https://neeksegal.com/level-test/",
+  "bale": "https://ble.ir/neeksegal",
+  "rubika": "https://rubika.ir/neeksegal",
+  "stats": "+۱٬۲۰۰ زبان‌آموز فعال، +۱۵٬۰۰۰ کلاس برگزارشده، ۱۰ سال سابقهٔ آموزش"
+ },
+ "modes": [
+  {
+   "count": 27,
+   "desc": "کلاس در محل آموزشگاه با تعامل مستقیم و گروه هم‌سطح.",
+   "id": "inperson",
+   "title": "🏫 آموزش حضوری"
+  },
+  {
+   "count": 24,
+   "desc": "کلاس زندهٔ اینترنتی در ساعت مشخص، بدون رفت‌وآمد.",
+   "id": "online",
+   "title": "💻 آموزش آنلاین"
+  },
+  {
+   "count": 11,
+   "desc": "ویدیوهای ضبط‌شده در پنل شخصی، با سرعت و زمان خودتان.",
+   "id": "offline",
+   "title": "🎧 آموزش آفلاین"
+  }
+ ],
+ "services": [
+  {
+   "id": "consult",
+   "title": "🆓 مشاورهٔ تخصصی رایگان",
+   "desc": "کارشناسان نیک‌سگال بر اساس سن، سطح و هدفتان بهترین مسیر را پیشنهاد می‌دهند؛ همین‌جا در ربات درخواستتان را ثبت کنید."
+  },
+  {
+   "id": "placement",
+   "title": "📝 تعیین سطح",
+   "desc": "تعیین سطح شفاهی یا آزمون، تا دقیقاً در کلاس هم‌سطح خودتان شروع کنید. در ربات تست سریع هم داریم."
+  },
+  {
+   "id": "panel",
+   "title": "📱 پنل شخصی زبان‌آموز",
+   "desc": "دوره‌ها، جزوات، سفارش‌ها و گواهی‌نامه‌ها در حساب شخصی و سامانهٔ آموزشی نیک‌سگال."
+  },
+  {
+   "id": "shop",
+   "title": "🛒 فروشگاه و خرید آنلاین دوره",
+   "desc": "همهٔ ۳۶ دوره و جزوه در فروشگاه سایت با انتخاب روش آموزش و پرداخت آنلاین."
+  },
+  {
+   "id": "booklets",
+   "title": "📚 جزوات رایگان PDF + فایل صوتی",
+   "desc": "جزوه‌های مکالمه و تمرین First Friends و Family and Friends با فایل صوتی، رایگان در سایت."
+  },
+  {
+   "id": "magazine",
+   "title": "📰 مجلهٔ نیک‌سگال",
+   "desc": "محتوای آموزشی رایگان زبان برای یادگیری روزانه و تقویت مکالمه."
+  },
+  {
+   "id": "certificate",
+   "title": "🏅 صدور گواهینامه",
+   "desc": "گواهی پایان دوره در پنل زبان‌آموز صادر می‌شود."
+  }
+ ],
+ "special_courses": [
+  {
+   "desc": "دورهٔ فشردهٔ مکالمهٔ کاربردی؛ از «می‌فهمم ولی نمی‌توانم حرف بزنم» تا گفت‌وگوی روان.\n• بدون ترجمهٔ ذهنی، در لحظه جمله بسازید\n• در جلسه یا گفت‌وگوی کاری انگلیسی شرکت کنید\n• با لهجه‌های مختلف راحت‌تر ارتباط بگیرید",
+   "id": "speakjet",
+   "price": "۵٬۰۰۰٬۰۰۰ تومان",
+   "title": "🗣 SpeakJet — مکالمهٔ فشردهٔ کاربردی",
+   "url": "https://neeksegal.com/product/speakjet/"
+  },
+  {
+   "desc": "دورهٔ تخصصی حرفه‌ای‌سازی مدرسان زبان؛ از تدریس درست به تدریس اثرگذار و حرفه‌ای.\n• کلاس را بر اساس نیاز گروه طراحی کنید، نه فقط ترتیب کتاب\n• پیشرفت زبان‌آموز را با معیار روشن اندازه بگیرید\n• کلاس‌های چندسطحی را بدون افت کیفیت اداره کنید",
+   "id": "pm",
+   "price": "۵٬۴۰۰٬۰۰۰ تومان",
+   "title": "👩‍🏫 Professional Master (PM) — ویژهٔ مدرسان",
+   "url": "https://neeksegal.com/product/professional-master-pm/"
+  }
+ ]
+}
