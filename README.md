@@ -8,7 +8,7 @@
 ## 🔗 دموی زنده
 
 - 🤖 ربات تلگرام: [@NeeksegalBot](https://t.me/NeeksegalBot)
-- 🎓 نمونهٔ دورهٔ تعاملی THE POWER OF NEGOTIATION: [مشاهدهٔ آنلاین](https://muse.ai/s/the-power-of-negotiation-dwrh-1c18fa5b-txx6xvxh682xpk7/vXN3PUggjaBIdAJ049Hr4m9AMF1OqFDs_Onrylt1Oko)
+- 🎓 نمونهٔ دورهٔ تعاملی THE POWER OF NEGOTIATION: [مشاهدهٔ آنلاین](https://ilqarlabs.github.io/neeksegal-telegram-bot/)
 
 ## ✨ امکانات
 
