@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEEK SPEAK — درس ۰۱: شروع مکالمه</title>
+<style>
+:root{--navy:#142A45;--blue:#2F618C;--gold:#C49A3C;--bg:#f2f6fa;--card:#fff;--ink:#22303e}
+*{box-sizing:border-box}
+body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9}
+header{background:linear-gradient(150deg,var(--navy) 55%,#1d3d5f);color:#fff;padding:22px 18px 16px}
+.brand{letter-spacing:3px;font-size:12px;color:#cfe0ef}
+header h1{margin:6px 0 0;font-size:30px}
+header .en-title{direction:ltr;text-align:right;color:#d7e4f0;font-size:14px}
+.slogan{direction:ltr;text-align:right;color:var(--gold);font-style:italic;font-size:13px;margin-top:8px}
+.goldline{width:90px;height:5px;background:var(--gold);border-radius:3px;margin:12px 0 4px}
+.progress-wrap{background:rgba(255,255,255,.18);border-radius:8px;height:12px;margin-top:14px;overflow:hidden}
+#progress{background:var(--gold);height:100%;width:0;transition:width .4s}
+#progress-label{font-size:13px;color:#d7e4f0;margin-top:5px}
+nav{display:flex;gap:8px;padding:12px;position:sticky;top:0;background:var(--bg);z-index:5;overflow-x:auto}
+nav button{flex:1;min-width:105px;padding:11px 6px;border:2px solid var(--blue);background:#fff;color:var(--navy);border-radius:12px;font-family:inherit;font-size:15px;font-weight:bold;cursor:pointer}
+nav button.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+main{max-width:860px;margin:0 auto;padding:4px 14px 40px}
+section{display:none}
+section.active{display:block}
+.card{background:var(--card);border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(20,42,69,.08)}
+.card h2{color:var(--navy);margin:0 0 8px;font-size:20px;border-bottom:3px solid var(--gold);padding-bottom:6px}
+.goal{background:var(--navy);color:#fff}
+.goal h2{color:#fff}
+.goal b{color:var(--gold)}
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.vocab{border:1px solid #d9e2ec;border-top:4px solid var(--gold);border-radius:12px;padding:12px}
+.vocab .w{direction:ltr;text-align:left;font-size:19px;font-weight:bold;color:var(--navy)}
+.vocab .m{color:var(--blue);font-weight:bold}
+.vocab .e{direction:ltr;text-align:left;font-size:14px;color:#5b6b7a}
+.listen{background:var(--blue);color:#fff;border:0;border-radius:9px;padding:6px 14px;font-family:inherit;cursor:pointer;margin-top:8px;font-size:14px}
+.speak-btn{background:var(--gold);color:var(--navy);border:0;border-radius:50%;width:34px;height:34px;font-size:16px;cursor:pointer;vertical-align:middle;margin-inline-start:8px;flex:none}
+.speak-btn:active{transform:scale(.92)}
+.vocab{cursor:pointer}
+.vocab:active,.pattern:active,.dlg p:active{background:#eef4fa}
+.pattern,.dlg p{cursor:pointer}
+.dlg p{display:flex;align-items:center;gap:4px}
+.hint{background:#fbf5e6;border:1px solid var(--gold);border-radius:10px;padding:8px 12px;font-weight:bold;color:var(--navy)}
+.pattern{direction:ltr;text-align:left;border:2px dashed var(--blue);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:17px;background:#fbfdff}
+.pattern b{color:var(--blue)}
+.dlg{direction:ltr;text-align:left;background:#f7fafc;border:1px solid #d9e2ec;border-radius:12px;padding:12px 16px;margin:10px 0}
+.dlg p{margin:5px 0}
+.who{color:var(--blue);font-weight:bold}
+.q{margin:16px 0}
+.q p{font-weight:bold;margin:0 0 8px}
+.opt{display:block;width:100%;text-align:right;font-family:inherit;font-size:16px;padding:11px 14px;margin:7px 0;border:2px solid #d9e2ec;background:#fff;border-radius:12px;cursor:pointer}
+.opt.en{direction:ltr;text-align:left}
+.opt.correct{border-color:#2e9e5b;background:#e9f7ee}
+.opt.wrong{border-color:#d9534f;background:#fdeeec}
+.opt:disabled{cursor:default;opacity:.92}
+.feedback{font-size:14px;min-height:24px}
+.score{font-size:18px;font-weight:bold;color:var(--navy)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;direction:ltr;justify-content:flex-start}
+.chip{border:2px solid var(--blue);background:#fff;color:var(--navy);border-radius:20px;padding:6px 16px;font-family:inherit;font-size:16px;cursor:pointer}
+.chip.used{opacity:.3;pointer-events:none}
+.built{direction:ltr;text-align:left;min-height:52px;border:2px dashed var(--gold);border-radius:12px;padding:10px 14px;font-size:18px;margin:10px 0;background:#fbf5e6}
+.btn{background:var(--navy);color:#fff;border:0;border-radius:12px;padding:11px 22px;font-family:inherit;font-size:16px;font-weight:bold;cursor:pointer;margin:6px 0 6px 8px}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.check label{display:block;padding:8px 4px;font-size:16px;cursor:pointer}
+footer{text-align:center;color:#7a8794;font-size:13px;padding:18px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">NEEK SEGAL | NEEK SPEAK</div>
+  <div class="goldline"></div>
+  <h1>درس ۰۱ ـ شروع مکالمه</h1>
+  <div class="en-title">Stage 1 — ME · Lesson 01: Starting a Conversation</div>
+  <div class="slogan">English for Real Life, Not Just English for the Classroom.</div>
+  <div class="progress-wrap"><div id="progress"></div></div>
+  <div id="progress-label">پیشرفت درس: ۰٪</div>
+</header>
+<nav>
+  <button data-tab="lesson" class="active">درس</button>
+  <button data-tab="practice">تمرین تعاملی</button>
+  <button data-tab="talk">مکالمه</button>
+  <button data-tab="homework">تکلیف و خودارزیابی</button>
+</nav>
+<main>
+<section id="lesson" class="active">
+  <div class="card goal"><h2>هدف ارتباطی درس</h2>
+  <p>در پایان این درس می‌توانی به انگلیسی <b>سلام کنی، خودت را کوتاه معرفی کنی، نام و شهر طرف مقابل را بپرسی</b> و مؤدبانه خداحافظی کنی؛ بدون خواندن از روی متن. موقعیت‌ها: اولین جلسهٔ کلاس، آشنایی با همکار جدید و سفر.</p></div>
+  <div class="card"><h2>واژگان اصلی</h2><p class="hint">🔊 روی هر کلمه، جمله یا خط مکالمه بزن تا برایت بخواند؛ بعد با صدای بلند تکرار کن.</p>
+  <div class="vocab-grid" id="vocab"></div></div>
+  <div class="card"><h2>الگوهای اصلی جمله</h2>
+  <div class="pattern">Hello, I'm <b>___</b>. · My name is <b>___</b>.</div>
+  <div class="pattern">What's your name? → I'm <b>Sara</b>.</div>
+  <div class="pattern">Where are you from? → I'm from <b>Tehran</b>.</div>
+  <div class="pattern">How are you? → I'm fine, thanks. And you?</div>
+  <div class="pattern">Nice to meet you. → Nice to meet you <b>too</b>.</div>
+  <div class="pattern">Goodbye! · See you later! · See you in class!</div></div>
+  <div class="card"><h2>مکالمهٔ رسمی ـ محیط کار</h2>
+  <div class="dlg">
+    <p><span class="who">Mr. Karimi:</span> Good morning. I'm Reza Karimi, your manager.</p>
+    <p><span class="who">Sara:</span> Good morning, Mr. Karimi. My name is Sara Ahmadi.</p>
+    <p><span class="who">Mr. Karimi:</span> Nice to meet you, Sara. Where are you from?</p>
+    <p><span class="who">Sara:</span> I'm from Isfahan. Nice to meet you too.</p>
+    <p><span class="who">Mr. Karimi:</span> Welcome to our team. See you later.</p>
+    <p><span class="who">Sara:</span> Thank you. Goodbye.</p>
+  </div>
+  <button class="listen" onclick="speak('Good morning. I am Reza Karimi, your manager. Good morning, Mr. Karimi. My name is Sara Ahmadi. Nice to meet you, Sara. Where are you from? I am from Isfahan. Nice to meet you too.')">🔊 کل مکالمه را بشنو</button></div>
+  <div class="card"><h2>مکالمهٔ دوستانه ـ کلاس</h2>
+  <div class="dlg">
+    <p><span class="who">Ali:</span> Hi! I'm Ali. What's your name?</p>
+    <p><span class="who">Mina:</span> Hi, Ali. I'm Mina. Nice to meet you.</p>
+    <p><span class="who">Ali:</span> Nice to meet you too. Where are you from, Mina?</p>
+    <p><span class="who">Mina:</span> I'm from Shiraz. And you?</p>
+    <p><span class="who">Ali:</span> I'm from Tehran. How are you today?</p>
+    <p><span class="who">Mina:</span> I'm fine, thanks. See you in class!</p>
+  </div>
+  <button class="listen" onclick="speak('Hi! I am Ali. What is your name? Hi, Ali. I am Mina. Nice to meet you. Nice to meet you too. Where are you from, Mina? I am from Shiraz. And you? I am from Tehran. How are you today? I am fine, thanks. See you in class!')">🔊 کل مکالمه را بشنو</button></div>
+</section>
+
+<section id="practice">
+  <div class="card"><h2>تمرین تعاملی</h2>
+  <p class="score">امتیاز: <span id="score">۰</span> از <span id="total">۰</span></p>
+  <div id="quiz"></div></div>
+  <div class="card"><h2>جمله‌سازی</h2>
+  <p>کلمه‌ها را به ترتیب درست انتخاب کن: «نام من سارا است.»</p>
+  <div class="built" id="built"></div>
+  <div class="chips" id="chips"></div>
+  <p class="feedback" id="build-feedback"></p>
+  <button class="btn" onclick="resetBuild()">از اول</button>
+  <button class="btn gold" onclick="checkBuild()">بررسی</button></div>
+</section>
+
+<section id="talk">
+  <div class="card"><h2>مکالمهٔ تعاملی ـ روز اول کلاس</h2>
+  <p>تو زبان‌آموز جدیدی. پاسخ درست را انتخاب کن و مکالمه را تا آخر ادامه بده.</p>
+  <div class="dlg" id="roleplay"></div>
+  <div id="rp-options"></div>
+  <p class="feedback" id="rp-feedback"></p>
+  <button class="btn" onclick="startRoleplay()">شروع دوباره</button></div>
+  <div class="card"><h2>کارت‌های ایفای نقش</h2>
+  <p><b>کارت الف:</b> زبان‌آموز جدید کلاس هستی؛ سلام کن، خودت را معرفی کن، نام و شهر هم‌کلاسی‌ات را بپرس و خداحافظی کن.</p>
+  <p><b>کارت ب:</b> همکار جدید شرکت هستی؛ رسمی سلام کن، نام کاملت را بگو، به سؤال‌ها پاسخ بده و تشکر کن.</p>
+  <p><b>کارت ج (سطح ۳):</b> مسافر هتل هستی؛ مکالمه را شروع کن و دست‌کم دو سؤال پیگیر بپرس.</p></div>
+</section>
+
+<section id="homework">
+  <div class="card"><h2>تکلیف خانه</h2>
+  <ol>
+    <li><b>تقویت زبان:</b> ۱۸ واژهٔ درس را بنویس و برای هرکدام جملهٔ مثال خودت را بساز.</li>
+    <li><b>تولید زبان:</b> فایل صوتی ۳۰ تا ۴۵ ثانیه‌ای ضبط کن: سلام، معرفی خود، شهر و خداحافظی.</li>
+    <li><b>شنیداری:</b> پادکست درس را گوش بده و هر عبارت را بعد از گوینده تکرار کن.</li>
+    <li><b>کاربرد واقعی:</b> این هفته یک بار در دنیای واقعی به انگلیسی سلام و معرفی کوتاه انجام بده.</li>
+  </ol></div>
+  <div class="card check"><h2>خودارزیابی</h2>
+  <label><input type="checkbox" class="self"> می‌توانم در هر سه زمان روز درست سلام کنم.</label>
+  <label><input type="checkbox" class="self"> می‌توانم نام و شهرم را بدون مکث بگویم.</label>
+  <label><input type="checkbox" class="self"> می‌توانم نام و شهر طرف مقابل را بپرسم.</label>
+  <label><input type="checkbox" class="self"> می‌توانم حالش را بپرسم و به سؤالش پاسخ بدهم.</label>
+  <label><input type="checkbox" class="self"> می‌توانم مؤدبانه خداحافظی کنم.</label>
+  <p class="feedback" id="self-feedback"></p></div>
+</section>
+</main>
+<footer>NEEK SEGAL | NEEK SPEAK — English for Real Life, Not Just English for the Classroom.</footer>
+
+<script>
+"use strict";
+const VOCAB = [
+ ["hello","سلام","Hello, I'm Sara."],["hi","سلام (دوستانه)","Hi! Nice to meet you."],
+ ["good morning","صبح بخیر","Good morning, class."],["good afternoon","بعدازظهر بخیر","Good afternoon, Mr. Karimi."],
+ ["good evening","عصر بخیر","Good evening, everyone."],["name","نام","My name is Ali."],
+ ["from","از (اهلِ)","I'm from Tehran."],["country","کشور","Iran is my country."],
+ ["city","شهر","Tehran is a big city."],["teacher","مدرس","She is my teacher."],
+ ["student","زبان‌آموز","I'm a student here."],["colleague","همکار","He is my colleague."],
+ ["class","کلاس","Welcome to our class."],["please","لطفاً","Your name, please."],
+ ["thank you","ممنون","Thank you very much."],["excuse me","ببخشید","Excuse me, what's your name?"],
+ ["nice to meet you","از آشنایی با شما خوشحالم","Nice to meet you, Sara."],
+ ["goodbye / see you later","خداحافظ / بعداً می‌بینمت","Goodbye! See you later."]
+];
+const QUIZ = [
+ {q:"ساعت ۹ صبح است. چه می‌گویی؟", opts:["Good morning!","Good evening!","Good night!"], a:0, why:"صبح‌ها Good morning می‌گوییم."},
+ {q:"What's ___ name?", opts:["you","your","yours"], a:1, why:"قبل از اسم، صفت ملکی می‌آید: your name.", en:true},
+ {q:"I'm ___ Tehran.", opts:["of","at","from"], a:2, why:"برای شهر و کشور از from استفاده می‌شود.", en:true},
+ {q:"Nice to ___ you.", opts:["meet","see","look"], a:0, why:"عبارت کامل: Nice to meet you.", en:true},
+ {q:"How ___ you?", opts:["is","are","am"], a:1, why:"با you فعل are می‌آید.", en:true},
+ {q:"پاسخ درست به Nice to meet you چیست؟", opts:["Me too.","Nice to meet you too.","Thank you, goodbye."], a:1, why:"پاسخ کامل و مؤدبانه همین است.", en:true},
+ {q:"در محیط کار با مدیر جدید، کدام درست‌تر است؟", opts:["Hi! I'm Sara.","Good morning. My name is Sara Ahmadi.","Hey, what's your name?"], a:1, why:"موقعیت رسمی: سلام کامل و نام و نام خانوادگی.", en:true},
+ {q:"برای برگرداندن سؤال به طرف مقابل چه می‌گویی؟", opts:["And you?","Excuse me?","See you?"], a:0, why:"And you? ساده‌ترین راه ادامهٔ مکالمه است.", en:true}
+];
+const RP = [
+ {who:"Mina", text:"Hi! I'm Mina. What's your name?",
+  opts:["Hi, Mina. I'm Sara. Nice to meet you.","Good night, Mina.","I'm from Tehran city."], a:0,
+  why:"شروع دوستانه و معرفی کوتاه، درست است."},
+ {who:"Mina", text:"Nice to meet you too. Where are you from, Sara?",
+  opts:["My name is Sara.","I'm from Isfahan. And you?","I'm fine, thanks."], a:1,
+  why:"پاسخ به سؤال شهر و برگرداندن سؤال با And you?"},
+ {who:"Mina", text:"I'm from Shiraz. How are you today?",
+  opts:["I'm fine, thanks. And you?","Where are you from?","Goodbye!"], a:0,
+  why:"احوال‌پرسی را پاسخ دادی و مکالمه را ادامه دادی."},
+ {who:"Mina", text:"I'm great! See you in class, Sara.",
+  opts:["Excuse me.","See you later, Mina!","What's your name?"], a:1,
+  why:"خداحافظی مؤدبانه و پایان درست مکالمه."}
+];
+
+let score = 0, answered = 0;
+const faNum = n => String(n).replace(/\d/g, d => "۰۱۲۳۴۵۶۷۸۹"[d]);
+
+let enVoice = null;
+function pickVoice(){
+  if(!("speechSynthesis" in window)) return;
+  const vs = speechSynthesis.getVoices();
+  enVoice = vs.find(v => /^en[-_]US/i.test(v.lang)) || vs.find(v => /^en[-_]GB/i.test(v.lang)) || vs.find(v => /^en/i.test(v.lang)) || null;
+}
+if("speechSynthesis" in window){ pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+function speak(text){
+  if(!("speechSynthesis" in window)) return;
+  if(!enVoice) pickVoice();
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = enVoice ? enVoice.lang : "en-US";
+  if(enVoice) u.voice = enVoice;
+  u.rate = 0.85;
+  speechSynthesis.speak(u);
+}
+function cleanForSpeech(t){
+  return t.replace(/^[A-Za-z. ]+:\s*/,"").replace(/___/g,"Sara").replace(/·/g,". ").replace(/→/g,". ").replace(/🔊/g,"").trim();
+}
+function addSpeakBtn(el, text){
+  const b = document.createElement("button");
+  b.className = "speak-btn"; b.type = "button"; b.textContent = "🔊";
+  b.setAttribute("aria-label","بشنو");
+  b.onclick = ev => { ev.stopPropagation(); speak(text); };
+  el.appendChild(b);
+}
+// الگوهای جمله و خط‌های مکالمه: ضربه بزن، بخواند
+document.querySelectorAll(".pattern").forEach(el => {
+  const t = cleanForSpeech(el.textContent);
+  addSpeakBtn(el, t);
+  el.onclick = () => speak(t);
+});
+document.querySelectorAll(".dlg p").forEach(el => {
+  const t = cleanForSpeech(el.textContent);
+  addSpeakBtn(el, t);
+  el.onclick = () => speak(t);
+});
+
+const vocabEl = document.getElementById("vocab");
+VOCAB.forEach(([w,m,e]) => {
+  const d = document.createElement("div"); d.className = "vocab";
+  d.innerHTML = '<div class="w"></div><div class="m"></div><div class="e"></div>';
+  d.children[0].textContent = w; d.children[1].textContent = m; d.children[2].textContent = e;
+  const b = document.createElement("button"); b.className = "listen"; b.textContent = "🔊 بشنو";
+  const say = () => speak(w.replace(" / ", ". ") + ". " + e);
+  b.onclick = ev => { ev.stopPropagation(); say(); };
+  d.onclick = say;
+  d.appendChild(b); vocabEl.appendChild(d);
+});
+
+document.querySelectorAll("nav button").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll("nav button").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll("section").forEach(s => s.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById(btn.dataset.tab).classList.add("active");
+    window.scrollTo(0,0);
+  };
+});
+
+const quizEl = document.getElementById("quiz");
+document.getElementById("total").textContent = faNum(QUIZ.length + 1);
+QUIZ.forEach((item, qi) => {
+  const wrap = document.createElement("div"); wrap.className = "q";
+  const p = document.createElement("p"); p.textContent = faNum(qi+1) + ". " + item.q;
+  if(item.en){ p.style.direction = "ltr"; p.style.textAlign = "left"; }
+  wrap.appendChild(p);
+  const fb = document.createElement("p"); fb.className = "feedback";
+  item.opts.forEach((opt, oi) => {
+    const b = document.createElement("button");
+    b.className = "opt" + (item.en || /[A-Za-z]/.test(opt) ? " en" : "");
+    b.textContent = opt;
+    b.onclick = () => {
+      [...wrap.querySelectorAll(".opt")].forEach(x => x.disabled = true);
+      answered++;
+      if(oi === item.a){ b.classList.add("correct"); score++; fb.textContent = "✅ درست! " + item.why; }
+      else { b.classList.add("wrong");
+        wrap.querySelectorAll(".opt")[item.a].classList.add("correct");
+        fb.textContent = "❌ " + item.why; }
+      updateProgress();
+    };
+    wrap.appendChild(b);
+  });
+  wrap.appendChild(fb); quizEl.appendChild(wrap);
+});
+
+const TARGET = ["My","name","is","Sara"];
+const SHUFFLED = ["Sara","is","My","name"];
+let built = [], buildDone = false;
+function renderChips(){
+  const c = document.getElementById("chips"); c.innerHTML = "";
+  SHUFFLED.forEach((w,i) => {
+    const b = document.createElement("button"); b.className = "chip"; b.textContent = w;
+    if(built.includes(i)) b.classList.add("used");
+    b.onclick = () => { built.push(i); renderBuild(); };
+    c.appendChild(b);
+  });
+}
+function renderBuild(){
+  document.getElementById("built").textContent = built.map(i => SHUFFLED[i]).join(" ");
+  renderChips();
+}
+function resetBuild(){ built = []; document.getElementById("build-feedback").textContent = ""; renderBuild(); }
+function checkBuild(){
+  const fb = document.getElementById("build-feedback");
+  const sentence = built.map(i => SHUFFLED[i]);
+  if(sentence.join(" ") === TARGET.join(" ")){
+    fb.textContent = "✅ آفرین! My name is Sara.";
+    speak("My name is Sara.");
+    if(!buildDone){ buildDone = true; score++; answered++; updateProgress(); }
+  } else {
+    fb.textContent = "❌ ترتیب درست نیست؛ با My شروع کن.";
+  }
+}
+renderBuild();
+
+let rpStep = 0, rpDone = false;
+function startRoleplay(){
+  rpStep = 0;
+  document.getElementById("roleplay").innerHTML = "";
+  document.getElementById("rp-feedback").textContent = "";
+  nextRp();
+}
+function nextRp(){
+  const box = document.getElementById("roleplay");
+  const optsEl = document.getElementById("rp-options");
+  optsEl.innerHTML = "";
+  if(rpStep >= RP.length){
+    const p = document.createElement("p");
+    p.innerHTML = "<b>مکالمه کامل شد! 🎉</b> حالا همین را با یک هم‌کلاسی واقعی اجرا کن.";
+    box.appendChild(p);
+    if(!rpDone){ rpDone = true; updateProgress(); }
+    return;
+  }
+  const step = RP[rpStep];
+  const p = document.createElement("p");
+  p.innerHTML = '<span class="who"></span> ';
+  p.querySelector(".who").textContent = step.who + ":";
+  p.appendChild(document.createTextNode(" " + step.text));
+  box.appendChild(p);
+  speak(step.text);
+  step.opts.forEach((opt, oi) => {
+    const b = document.createElement("button"); b.className = "opt en"; b.textContent = opt;
+    b.onclick = () => {
+      const fb = document.getElementById("rp-feedback");
+      if(oi === step.a){
+        b.classList.add("correct");
+        const mine = document.createElement("p");
+        mine.innerHTML = '<span class="who">You:</span> ';
+        mine.appendChild(document.createTextNode(opt));
+        box.appendChild(mine);
+        fb.textContent = "✅ " + step.why;
+        rpStep++; setTimeout(nextRp, 700);
+      } else {
+        b.classList.add("wrong"); b.disabled = true;
+        fb.textContent = "❌ دوباره فکر کن؛ پاسخ باید به سؤال مینا جواب بدهد.";
+      }
+    };
+    optsEl.appendChild(b);
+  });
+}
+startRoleplay();
+
+document.querySelectorAll(".self").forEach(cb => cb.onchange = updateProgress);
+
+function updateProgress(){
+  document.getElementById("score").textContent = faNum(score);
+  const quizPart = answered / (QUIZ.length + 1) * 50;
+  const rpPart = rpDone ? 25 : (rpStep / RP.length * 25);
+  const checks = [...document.querySelectorAll(".self")].filter(c => c.checked).length;
+  const selfPart = checks / 5 * 25;
+  const pct = Math.round(quizPart + rpPart + selfPart);
+  document.getElementById("progress").style.width = pct + "%";
+  document.getElementById("progress-label").textContent = "پیشرفت درس: " + faNum(pct) + "٪";
+  const sf = document.getElementById("self-feedback");
+  if(checks === 5) sf.textContent = "🎉 هر پنج هدف درس را داری؛ آمادهٔ درس بعدی هستی.";
+  else if(checks >= 3) sf.textContent = "نزدیکی! پادکست درس را یک بار دیگر گوش بده و مکالمه را تمرین کن.";
+  else if(checks > 0) sf.textContent = "شروع خوبی است؛ بخش درس را مرور کن و دوباره خودت را بسنج.";
+}
+updateProgress();
+</script>
+</body>
+</html>
