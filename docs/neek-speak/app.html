@@ -88,6 +88,71 @@ footer{text-align:center;color:#7a8794;font-size:13px;padding:18px}
 .btn.dunno{background:#fff;color:#b03a37;border:2px solid #d9534f}
 .fc-status{text-align:center;font-weight:bold;color:var(--navy);margin-top:10px;min-height:30px}
 @media(max-width:520px){.fc-scene{height:280px}.fc-word{font-size:30px}.fc-meaning{font-size:25px}nav button{min-width:82px;font-size:14px}}
+
+/* ===== بازبینی مؤسسه: تایپوگرافی درشت‌تر/تیره‌تر + ساختارها ===== */
+body{font-size:19px;color:#0e1c2a;font-weight:500}
+header h1{font-size:37px;font-weight:900}
+.brand{font-size:14px;font-weight:800}
+header .en-title{font-size:16px;font-weight:700}
+.slogan{font-size:15px;font-weight:700}
+#progress-label{font-size:15px;font-weight:800}
+nav button{font-size:16px;font-weight:800;min-width:94px;padding:13px 6px}
+.card h2{font-size:26px;font-weight:900}
+.card h3{color:var(--navy);font-size:22px;font-weight:900;margin:18px 0 6px}
+.hint{font-size:17px}
+.vocab .w{font-size:24px;font-weight:900}
+.vocab .m{font-size:18px;font-weight:800}
+.vocab .e{font-size:16px;color:#2c4257;font-weight:700}
+.pattern{font-size:21px;font-weight:800;color:#0e1c2a}
+.dlg{font-size:20px;font-weight:700;color:#0e1c2a}
+.listen{font-size:16px;font-weight:800;padding:9px 18px}
+.opt{font-size:19px;font-weight:700;color:#0e1c2a}
+.q p{font-size:19px;font-weight:800}
+.chip{font-size:18px;font-weight:800}
+.built{font-size:21px;font-weight:800}
+.btn{font-size:17px;font-weight:800}
+.check label{font-size:18px;font-weight:600}
+.score{font-size:20px;font-weight:900}
+.feedback{font-size:16px;font-weight:700}
+.fc-word{font-size:45px;font-weight:900}
+.fc-meaning{font-size:34px;font-weight:900}
+.fc-example{font-size:20px;font-weight:700}
+footer{font-size:14px;font-weight:700}
+/* رنگ‌های جایگذاری */
+.kind-noun{--k:#2F618C}.kind-verb{--k:#B07D1E}.kind-adjective{--k:#2E7D52}.kind-adverb{--k:#7B4FA6}
+/* برچسب سطح رسمی‌بودن */
+.reg{display:inline-block;color:#fff;font-weight:900;font-size:13px;line-height:1.5;border-radius:999px;padding:1px 12px;margin-inline-start:8px;vertical-align:middle;white-space:nowrap}
+.reg-formal{background:#142A45}.reg-informal{background:#0E7C6B}.reg-street{background:#D96C00}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin:10px 0}
+.legend-item{display:flex;align-items:center;gap:6px;font-weight:800;font-size:16px}
+.legend .reg{margin-inline-start:0}
+.dot{width:16px;height:16px;border-radius:50%;background:var(--k);flex:none}
+.slot-name{color:var(--k);font-weight:900}
+/* سازندهٔ ساختار */
+.frame-line{direction:ltr;text-align:left;font-size:26px;font-weight:900;color:#0e1c2a;background:#f7fafc;border:2px solid #d9e2ec;border-radius:14px;padding:12px 16px;margin:10px 0}
+.slot-pill{background:var(--k);color:#fff;border-radius:10px;padding:1px 14px;font-size:21px;white-space:nowrap}
+.slot-label{font-weight:900;font-size:17px;margin:14px 0 6px;display:flex;align-items:center;gap:7px}
+.slot-chips{display:flex;flex-wrap:wrap;gap:9px;direction:ltr;justify-content:flex-start}
+.slot-chip{border:3px solid var(--k);background:#fff;color:#0e1c2a;border-radius:999px;padding:7px 16px;font-family:inherit;font-size:18px;font-weight:800;cursor:pointer}
+.slot-chip .fa{font-size:14px;font-weight:700;opacity:.75;margin-left:6px}
+.slot-chip.sel{background:var(--k);color:#fff}
+.slot-chip:active{transform:scale(.95)}
+.built-row{display:flex;align-items:center;gap:12px;margin-top:16px}
+.built-sentence{flex:1;direction:ltr;text-align:left;font-size:29px;font-weight:900;color:#0e1c2a;background:#fbf5e6;border:3px dashed var(--gold);border-radius:14px;padding:12px 16px;line-height:1.5}
+.slot-word{color:var(--k);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.speak-big{background:var(--gold);color:var(--navy);border:0;border-radius:14px;padding:14px 18px;font-family:inherit;font-size:18px;font-weight:900;cursor:pointer;flex:none}
+.speak-big:active{transform:scale(.94)}
+.frame-counter{font-weight:900;color:var(--navy);font-size:17px;margin:10px 0 2px}
+.frame-note{font-weight:700;color:#2c4257;margin:4px 0}
+/* عبارت‌های جایگزین */
+.alt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:8px 0 4px}
+.alt-card{text-align:right;font-family:inherit;background:#fff;border:2px solid #d9e2ec;border-top:5px solid var(--gold);border-radius:14px;padding:12px 14px;cursor:pointer;color:#0e1c2a}
+.alt-card:active{background:#eef4fa}
+.alt-en{direction:ltr;text-align:left;font-size:22px;font-weight:900;color:var(--navy);line-height:1.45}
+.alt-fa{font-size:16px;font-weight:700;color:#2c4257;margin-top:2px}
+.alt-card .reg{margin:7px 0 0}
+.alt-speak{float:left;font-size:20px}
+@media(max-width:520px){body{font-size:18px}header h1{font-size:31px}.built-sentence{font-size:24px}.frame-line{font-size:22px}nav button{min-width:86px;font-size:15px}.fc-word{font-size:34px}}
 </style>
 </head>
 <body>
@@ -102,6 +167,7 @@ footer{text-align:center;color:#7a8794;font-size:13px;padding:18px}
 </header>
 <nav>
   <button data-tab="lesson" class="active">درس</button>
+  <button data-tab="structures">ساختارها</button>
   <button data-tab="flashcards">فلش‌کارت</button>
   <button data-tab="practice">تمرین تعاملی</button>
   <button data-tab="talk">مکالمه</button>
@@ -111,6 +177,15 @@ footer{text-align:center;color:#7a8794;font-size:13px;padding:18px}
 <section id="lesson" class="active">
   <div class="card goal"><h2>هدف ارتباطی درس</h2>
   <p>در پایان این درس می‌توانی به انگلیسی <b>سلام کنی، خودت را کوتاه معرفی کنی، نام و شهر طرف مقابل را بپرسی</b> و مؤدبانه خداحافظی کنی؛ بدون خواندن از روی متن. موقعیت‌ها: اولین جلسهٔ کلاس، آشنایی با همکار جدید و سفر.</p></div>
+  <div class="card"><h2>سطح رسمی‌بودن عبارت‌ها</h2>
+  <p>هر عبارت یک برچسب دارد تا بدانی کجا می‌توانی از آن استفاده کنی:</p>
+  <div class="legend">
+    <span class="legend-item"><span class="reg reg-formal">رسمی</span> محیط کار و افراد غریبه</span>
+    <span class="legend-item"><span class="reg reg-informal">خودمانی</span> دوست و هم‌کلاسی</span>
+    <span class="legend-item"><span class="reg reg-street">خیابانی</span> فقط دوست خیلی صمیمی؛ در محیط کار نه!</span>
+  </div>
+  <p class="frame-note">در بخش <b>«ساختارها»</b> با یک قالب ثابت و <b>جایگذاری</b> اسم، فعل، صفت و قید، ده‌ها جمله می‌سازی و برای هر موقعیت چند عبارت جایگزین یاد می‌گیری.</p>
+  <button class="btn gold" type="button" onclick="document.querySelector('[data-tab=structures]').click()">برو به ساختارها ←</button></div>
   <div class="card"><h2>واژگان اصلی</h2><p class="hint">🔊 روی هر کلمه، جمله یا خط مکالمه بزن تا برایت بخواند؛ بعد با صدای بلند تکرار کن.</p>
   <div class="vocab-grid" id="vocab"></div></div>
   <div class="card"><h2>الگوهای اصلی جمله</h2>
@@ -121,7 +196,7 @@ footer{text-align:center;color:#7a8794;font-size:13px;padding:18px}
   <div class="pattern">Nice to meet you. → Nice to meet you <b>too</b>.</div>
   <div class="pattern">Goodbye! · See you later! · See you in class!</div></div>
   <div class="card"><h2>مکالمهٔ رسمی ـ محیط کار</h2>
-  <div class="dlg">
+  <div class="dlg dlg-formal">
     <p><span class="who">Mr. Karimi:</span> Good morning. I'm Reza Karimi, your manager.</p>
     <p><span class="who">Sara:</span> Good morning, Mr. Karimi. My name is Sara Ahmadi.</p>
     <p><span class="who">Mr. Karimi:</span> Nice to meet you, Sara. Where are you from?</p>
@@ -131,7 +206,7 @@ footer{text-align:center;color:#7a8794;font-size:13px;padding:18px}
   </div>
   <button class="listen" onclick="speak('Good morning. I am Reza Karimi, your manager. Good morning, Mr. Karimi. My name is Sara Ahmadi. Nice to meet you, Sara. Where are you from? I am from Isfahan. Nice to meet you too.')">🔊 کل مکالمه را بشنو</button></div>
   <div class="card"><h2>مکالمهٔ دوستانه ـ کلاس</h2>
-  <div class="dlg">
+  <div class="dlg dlg-informal">
     <p><span class="who">Ali:</span> Hi! I'm Ali. What's your name?</p>
     <p><span class="who">Mina:</span> Hi, Ali. I'm Mina. Nice to meet you.</p>
     <p><span class="who">Ali:</span> Nice to meet you too. Where are you from, Mina?</p>
@@ -142,6 +217,29 @@ footer{text-align:center;color:#7a8794;font-size:13px;padding:18px}
   <button class="listen" onclick="speak('Hi! I am Ali. What is your name? Hi, Ali. I am Mina. Nice to meet you. Nice to meet you too. Where are you from, Mina? I am from Shiraz. And you? I am from Tehran. How are you today? I am fine, thanks. See you in class!')">🔊 کل مکالمه را بشنو</button></div>
 </section>
 
+
+<section id="structures">
+  <div class="card goal"><h2>ساختارها ـ یک قالب، ده‌ها جمله</h2>
+  <p>راز مکالمه همین است: قالب ثابت می‌ماند و فقط <b>کلمهٔ رنگی</b> را با <b>جایگذاری</b> عوض می‌کنی؛ هر بار یک جملهٔ تازه ساخته می‌شود. روی کلمه‌ها بزن، جمله را ببین و با دکمهٔ 🔊 بشنو. با قالب‌های این درس روی هم <b><span id="frames-total">…</span> جملهٔ متفاوت</b> می‌توانی بسازی!</p></div>
+  <div class="card"><h2>رنگ هر جای خالی چه معنایی دارد؟</h2>
+  <div class="legend">
+    <span class="legend-item kind-noun"><span class="dot"></span><span class="slot-name">اسم</span> noun ـ Sara, Tehran</span>
+    <span class="legend-item kind-verb"><span class="dot"></span><span class="slot-name">فعل</span> verb ـ speak, learn</span>
+    <span class="legend-item kind-adjective"><span class="dot"></span><span class="slot-name">صفت</span> adjective ـ happy, tired</span>
+    <span class="legend-item kind-adverb"><span class="dot"></span><span class="slot-name">قید</span> adverb ـ really, later</span>
+  </div>
+  <p class="frame-note">و برچسب سطح رسمی‌بودن هر عبارت:</p>
+  <div class="legend">
+    <span class="legend-item"><span class="reg reg-formal">رسمی</span> محیط کار و افراد غریبه</span>
+    <span class="legend-item"><span class="reg reg-informal">خودمانی</span> دوست و هم‌کلاسی</span>
+    <span class="legend-item"><span class="reg reg-street">خیابانی</span> فقط دوست خیلی صمیمی؛ در محیط کار نه!</span>
+  </div>
+  </div>
+  <div id="frames"></div>
+  <div class="card"><h2>عبارت‌های جایگزین ـ برای هر موقعیت، چند راه</h2>
+  <p class="hint">🔊 روی هر عبارت بزن تا بشنوی؛ بعد با صدای بلند تکرار کن. به برچسبش دقت کن: رسمی، خودمانی یا خیابانی.</p>
+  <div id="alts"></div></div>
+</section>
 
 <section id="flashcards">
   <div class="card"><h2>فلش‌کارت‌های درس</h2>
@@ -208,6 +306,7 @@ footer{text-align:center;color:#7a8794;font-size:13px;padding:18px}
     <li><b>تقویت زبان:</b> ۱۸ واژهٔ درس را بنویس و برای هرکدام جملهٔ مثال خودت را بساز.</li>
     <li><b>تولید زبان:</b> فایل صوتی ۳۰ تا ۴۵ ثانیه‌ای ضبط کن: سلام، معرفی خود، شهر و خداحافظی.</li>
     <li><b>شنیداری:</b> پادکست درس را گوش بده و هر عبارت را بعد از گوینده تکرار کن.</li>
+    <li><b>ساختارها:</b> در بخش «ساختارها» با هر قالب دست‌کم ۵ جملهٔ متفاوت بساز و هرکدام را با صدای بلند بگو.</li>
     <li><b>کاربرد واقعی:</b> این هفته یک بار در دنیای واقعی به انگلیسی سلام و معرفی کوتاه انجام بده.</li>
   </ol></div>
   <div class="card check"><h2>خودارزیابی</h2>
@@ -224,16 +323,16 @@ footer{text-align:center;color:#7a8794;font-size:13px;padding:18px}
 <script>
 "use strict";
 const VOCAB = [
- ["hello","سلام","Hello, I'm Sara."],["hi","سلام (دوستانه)","Hi! Nice to meet you."],
- ["good morning","صبح بخیر","Good morning, class."],["good afternoon","بعدازظهر بخیر","Good afternoon, Mr. Karimi."],
- ["good evening","عصر بخیر","Good evening, everyone."],["name","نام","My name is Ali."],
+ ["hello","سلام","Hello, I'm Sara.","formal"],["hi","سلام (دوستانه)","Hi! Nice to meet you.","informal"],
+ ["good morning","صبح بخیر","Good morning, class.","formal"],["good afternoon","بعدازظهر بخیر","Good afternoon, Mr. Karimi.","formal"],
+ ["good evening","عصر بخیر","Good evening, everyone.","formal"],["name","نام","My name is Ali."],
  ["from","از (اهلِ)","I'm from Tehran."],["country","کشور","Iran is my country."],
  ["city","شهر","Tehran is a big city."],["teacher","مدرس","She is my teacher."],
  ["student","زبان‌آموز","I'm a student here."],["colleague","همکار","He is my colleague."],
- ["class","کلاس","Welcome to our class."],["please","لطفاً","Your name, please."],
- ["thank you","ممنون","Thank you very much."],["excuse me","ببخشید","Excuse me, what's your name?"],
- ["nice to meet you","از آشنایی با شما خوشحالم","Nice to meet you, Sara."],
- ["goodbye / see you later","خداحافظ / بعداً می‌بینمت","Goodbye! See you later."]
+ ["class","کلاس","Welcome to our class."],["please","لطفاً","Your name, please.","formal"],
+ ["thank you","ممنون","Thank you very much.","formal"],["excuse me","ببخشید","Excuse me, what's your name?","formal"],
+ ["nice to meet you","از آشنایی با شما خوشحالم","Nice to meet you, Sara.","formal"],
+ ["goodbye / see you later","خداحافظ / بعداً می‌بینمت","Goodbye! See you later.","informal"]
 ];
 const QUIZ = [
  {q:"ساعت ۹ صبح است. چه می‌گویی؟", opts:["Good morning!","Good evening!","Good night!"], a:0, why:"صبح‌ها Good morning می‌گوییم."},
@@ -281,7 +380,7 @@ function speak(text){
   speechSynthesis.speak(u);
 }
 function cleanForSpeech(t){
-  return t.replace(/^[A-Za-z. ]+:\s*/,"").replace(/___/g,"Sara").replace(/·/g,". ").replace(/→/g,". ").replace(/🔊/g,"").trim();
+  return t.replace(/رسمی|خودمانی|خیابانی/g,"").replace(/^[A-Za-z. ]+:\s*/,"").replace(/___/g,"Sara").replace(/·/g,". ").replace(/→/g,". ").replace(/🔊/g,"").trim();
 }
 function addSpeakBtn(el, text){
   const b = document.createElement("button");
@@ -297,16 +396,30 @@ document.querySelectorAll(".pattern").forEach(el => {
   el.onclick = () => speak(t);
 });
 document.querySelectorAll(".dlg p").forEach(el => {
+  const reg = el.parentElement.classList.contains("dlg-formal") ? "formal"
+            : el.parentElement.classList.contains("dlg-informal") ? "informal" : null;
+  if(reg){
+    const badge = document.createElement("span");
+    badge.className = "reg reg-" + reg;
+    badge.textContent = {formal:"رسمی", informal:"خودمانی", street:"خیابانی"}[reg];
+    el.appendChild(badge);
+  }
   const t = cleanForSpeech(el.textContent);
   addSpeakBtn(el, t);
   el.onclick = () => speak(t);
 });
 
 const vocabEl = document.getElementById("vocab");
-VOCAB.forEach(([w,m,e]) => {
+VOCAB.forEach(([w,m,e,reg]) => {
   const d = document.createElement("div"); d.className = "vocab";
   d.innerHTML = '<div class="w"></div><div class="m"></div><div class="e"></div>';
   d.children[0].textContent = w; d.children[1].textContent = m; d.children[2].textContent = e;
+  if(reg){
+    const badge = document.createElement("span");
+    badge.className = "reg reg-" + reg;
+    badge.textContent = {formal:"رسمی", informal:"خودمانی", street:"خیابانی"}[reg];
+    d.children[1].appendChild(badge);
+  }
   const b = document.createElement("button"); b.className = "listen"; b.textContent = "🔊 بشنو";
   const say = () => speak(w.replace(" / ", ". ") + ". " + e);
   b.onclick = ev => { ev.stopPropagation(); say(); };
@@ -497,6 +610,179 @@ document.getElementById("fc-restart").onclick = () => {
   fcOrder = VOCAB.map((_, i) => i); fcPos = 0; fcKnown.clear(); fcRender();
 };
 fcRender();
+
+/* ===== ساختارها: یک قالب + جایگذاری اسم/فعل/صفت/قید ===== */
+const REG_LABEL = {formal:"رسمی", informal:"خودمانی", street:"خیابانی"};
+const FRAMES = [
+ {title:"معرفی خودم", note:"قالب ثابت است؛ فقط اسم را جایگذاری کن: نامت، یا شغل و نقشت.",
+  tokens:["I'm ", {slot:0}, "."],
+  slots:[{kind:"noun", label:"اسم", en:"noun", options:[
+    ["Sara","سارا"],["Ali","علی"],["Mina","مینا"],
+    ["a student","یک زبان‌آموز"],["a teacher","یک مدرس"],["a colleague","یک همکار"]]}]},
+ {title:"شهر و کشورم", note:"فقط اسم شهر را عوض کن؛ با همین یک قالب از هر شهری می‌توانی بگویی اهل کجایی.",
+  tokens:["I'm from ", {slot:0}, "."],
+  slots:[{kind:"noun", label:"اسم شهر", en:"noun", options:[
+    ["Tehran","تهران"],["Isfahan","اصفهان"],["Shiraz","شیراز"],
+    ["Mashhad","مشهد"],["Tabriz","تبریز"],["Karaj","کرج"]]}]},
+ {title:"حال و احساسم", note:"اینجا دو جای خالی داری: اول قید (چقدر؟) بعد صفت (چه حسی؟). هر ترکیب، یک جملهٔ تازه است.",
+  tokens:["I'm ", {slot:0}, " ", {slot:1}, "."],
+  slots:[
+   {kind:"adverb", label:"قید", en:"adverb", options:[
+     ["really","واقعاً"],["very","خیلی"],["so","خیلی / چقدر"],["quite","نسبتاً"]]},
+   {kind:"adjective", label:"صفت", en:"adjective", options:[
+     ["happy","خوشحال"],["tired","خسته"],["good","خوب"],
+     ["fine","روبه‌راه"],["busy","مشغول"],["hungry","گرسنه"]]}]},
+ {title:"کارهایی که انجام می‌دهم", note:"فقط فعل را جایگذاری کن؛ جمله دربارهٔ زبان انگلیسی ثابت می‌ماند.",
+  tokens:["I ", {slot:0}, " English."],
+  slots:[{kind:"verb", label:"فعل", en:"verb", options:[
+    ["speak","صحبت می‌کنم"],["learn","یاد می‌گیرم"],["study","می‌خوانم"],["teach","تدریس می‌کنم"]]}]},
+ {title:"خداحافظی و قرار بعدی", note:"فقط قید زمان را عوض کن تا بگویی کی دوباره هم را می‌بینید.",
+  tokens:["See you ", {slot:0}, "!"],
+  slots:[{kind:"adverb", label:"قید زمان", en:"adverb", options:[
+    ["later","بعداً"],["tomorrow","فردا"],["soon","به‌زودی"],
+    ["tonight","امشب"],["in class","در کلاس"],["next week","هفتهٔ آینده"]]}]}
+];
+let framesTotal = 0;
+const framesEl = document.getElementById("frames");
+FRAMES.forEach(frame => {
+  const combos = frame.slots.reduce((n, sl) => n * sl.options.length, 1);
+  framesTotal += combos;
+  const state = frame.slots.map(() => 0);
+  const made = new Set();
+  const card = document.createElement("div"); card.className = "card";
+  const h = document.createElement("h2"); h.textContent = "ساختار: " + frame.title;
+  card.appendChild(h);
+  const note = document.createElement("p"); note.className = "frame-note"; note.textContent = frame.note;
+  card.appendChild(note);
+  const line = document.createElement("div"); line.className = "frame-line";
+  frame.tokens.forEach(tok => {
+    if(typeof tok === "string"){ line.appendChild(document.createTextNode(tok)); }
+    else {
+      const sl = frame.slots[tok.slot];
+      const pill = document.createElement("span");
+      pill.className = "slot-pill kind-" + sl.kind;
+      pill.textContent = "[" + sl.label + "]";
+      line.appendChild(pill);
+    }
+  });
+  card.appendChild(line);
+  const chipRows = [];
+  frame.slots.forEach((sl, si) => {
+    const lab = document.createElement("div");
+    lab.className = "slot-label kind-" + sl.kind;
+    const dot = document.createElement("span"); dot.className = "dot";
+    const labText = document.createElement("span");
+    labText.innerHTML = "";
+    const nameSpan = document.createElement("span"); nameSpan.className = "slot-name";
+    nameSpan.textContent = sl.label + " (" + sl.en + ")";
+    labText.appendChild(nameSpan);
+    labText.appendChild(document.createTextNode(" ـ یکی را برای جایگذاری انتخاب کن:"));
+    lab.appendChild(dot); lab.appendChild(labText);
+    card.appendChild(lab);
+    const row = document.createElement("div"); row.className = "slot-chips";
+    sl.options.forEach(([en, fa], oi) => {
+      const chip = document.createElement("button");
+      chip.type = "button"; chip.className = "slot-chip kind-" + sl.kind;
+      const enSpan = document.createElement("span"); enSpan.textContent = en;
+      const faSpan = document.createElement("span"); faSpan.className = "fa"; faSpan.textContent = fa;
+      chip.appendChild(enSpan); chip.appendChild(faSpan);
+      chip.onclick = () => { state[si] = oi; render(); };
+      row.appendChild(chip);
+    });
+    card.appendChild(row);
+    chipRows.push(row);
+  });
+  const builtRow = document.createElement("div"); builtRow.className = "built-row";
+  const builtEl = document.createElement("div"); builtEl.className = "built-sentence";
+  const speakBtn = document.createElement("button");
+  speakBtn.type = "button"; speakBtn.className = "speak-big"; speakBtn.textContent = "🔊 بشنو";
+  builtRow.appendChild(builtEl); builtRow.appendChild(speakBtn);
+  card.appendChild(builtRow);
+  const counter = document.createElement("p"); counter.className = "frame-counter";
+  card.appendChild(counter);
+  function sentenceText(){
+    return frame.tokens.map(tok =>
+      typeof tok === "string" ? tok : frame.slots[tok.slot].options[state[tok.slot]][0]).join("");
+  }
+  function render(){
+    chipRows.forEach((row, si) =>
+      [...row.children].forEach((chip, oi) => chip.classList.toggle("sel", oi === state[si])));
+    builtEl.innerHTML = "";
+    frame.tokens.forEach(tok => {
+      if(typeof tok === "string"){ builtEl.appendChild(document.createTextNode(tok)); }
+      else {
+        const w = document.createElement("span");
+        w.className = "slot-word kind-" + frame.slots[tok.slot].kind;
+        w.textContent = frame.slots[tok.slot].options[state[tok.slot]][0];
+        builtEl.appendChild(w);
+      }
+    });
+    made.add(sentenceText());
+    counter.textContent = "با این قالب " + faNum(combos) + " جملهٔ متفاوت می‌توانی بسازی · تا حالا " +
+      faNum(made.size) + " جمله ساختی" + (made.size >= combos ? " ـ همه‌اش را ساختی! 🎉" : "");
+  }
+  speakBtn.onclick = () => speak(sentenceText());
+  render();
+  framesEl.appendChild(card);
+});
+document.getElementById("frames-total").textContent = faNum(framesTotal);
+
+/* ===== عبارت‌های جایگزین با برچسب سطح رسمی‌بودن ===== */
+const ALTS = [
+ {title:"سلام", items:[
+   ["Hello!","سلام","formal"],["Good morning!","صبح بخیر","formal"],
+   ["Hi!","سلام","informal"],["Hey!","سلام!","informal"],
+   ["Hey there!","سلام رفیق!","street"],["Yo!","هی! (فقط با دوست خیلی صمیمی)","street"]]},
+ {title:"معرفی", items:[
+   ["My name is Sara.","نام من ساراست.","formal"],
+   ["This is Sara.","این ساراست. (معرفی یک نفر دیگر)","formal"],
+   ["I'm Sara.","من سارام.","informal"],
+   ["Call me Sara.","سارا صدام کن.","informal"]]},
+ {title:"احوال‌پرسی و پاسخ", items:[
+   ["How are you?","حال شما چطور است؟","formal"],
+   ["I'm fine, thanks.","خوبم، ممنون.","formal"],
+   ["How's it going?","چطور می‌گذره؟","informal"],
+   ["I'm great!","عالیم!","informal"],
+   ["Not bad.","بد نیستم.","informal"],
+   ["What's up?","چه خبر؟","street"],
+   ["Same as always.","مثل همیشه.","street"]]},
+ {title:"واکنش علاقه و تعجب", items:[
+   ["That's interesting.","جالبه.","formal"],
+   ["I see.","متوجه شدم. / آهان.","formal"],
+   ["Really?","واقعاً؟","informal"],
+   ["Nice!","چه خوب!","informal"],
+   ["That's great!","عالیه!","informal"],
+   ["So good!","خیلی خوبه!","informal"],
+   ["Wow!","وای!","informal"],
+   ["No way!","نه بابا! / امکان نداره!","street"]]},
+ {title:"خداحافظی", items:[
+   ["Goodbye.","خداحافظ.","formal"],
+   ["See you later.","بعداً می‌بینمت.","informal"],
+   ["See you soon.","به‌زودی می‌بینمت.","informal"],
+   ["Bye!","بای! / خداحافظ!","informal"],
+   ["Take care.","مراقب خودت باش.","informal"],
+   ["Catch you later!","بعداً می‌بینمت، رفیق!","street"],
+   ["Later!","بعداً!","street"]]}
+];
+const altsEl = document.getElementById("alts");
+ALTS.forEach(group => {
+  const h = document.createElement("h3"); h.textContent = group.title;
+  altsEl.appendChild(h);
+  const grid = document.createElement("div"); grid.className = "alt-grid";
+  group.items.forEach(([en, fa, reg]) => {
+    const card = document.createElement("button");
+    card.type = "button"; card.className = "alt-card";
+    const sp = document.createElement("span"); sp.className = "alt-speak"; sp.textContent = "🔊";
+    const enEl = document.createElement("div"); enEl.className = "alt-en"; enEl.textContent = en;
+    const faEl = document.createElement("div"); faEl.className = "alt-fa"; faEl.textContent = fa;
+    const badge = document.createElement("span");
+    badge.className = "reg reg-" + reg; badge.textContent = REG_LABEL[reg];
+    card.appendChild(sp); card.appendChild(enEl); card.appendChild(faEl); card.appendChild(badge);
+    card.onclick = () => speak(en);
+    grid.appendChild(card);
+  });
+  altsEl.appendChild(grid);
+});
 </script>
 </body>
 </html>
