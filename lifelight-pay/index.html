@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پرداخت دوره قلب و نور</title>
+<script src="https://tapi.bale.ai/miniapp.js"></script>
+<style>
+  body{font-family:Tahoma,Arial,sans-serif;background:#0b1020;color:#f5eeda;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
+  .card{max-width:420px;width:100%}
+  h1{font-size:22px;margin:0 0 12px;color:#e8c877}
+  p{line-height:2;color:#d8d2c2}
+  button{background:#e8c877;color:#141414;border:0;border-radius:14px;padding:14px 28px;font-size:17px;font-family:inherit;cursor:pointer;width:100%}
+  #status{margin-top:16px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>پرداخت دوره قلب و نور</h1>
+  <p id="hint">در حال باز کردن صفحهٔ پرداخت…</p>
+  <button id="pay" type="button">پرداخت</button>
+  <p id="status"></p>
+</div>
+<script>
+(function () {
+  var statusEl = document.getElementById('status');
+  var hintEl = document.getElementById('hint');
+  var btn = document.getElementById('pay');
+  var webApp = window.Bale && window.Bale.WebApp;
+
+  function invoiceParams() {
+    var param = '';
+    if (webApp && webApp.startParam) param = String(webApp.startParam);
+    if (!param) {
+      var q = new URLSearchParams(window.location.search);
+      param = q.get('tgWebAppStartParam') || q.get('startapp') || q.get('invoice_id') || '';
+    }
+    param = decodeURIComponent(param || '').trim();
+    if (!param) return '';
+    if (param.indexOf('invoice_id=') === 0) return param;
+    return 'invoice_id=' + param;
+  }
+
+  var params = invoiceParams();
+
+  function openPay() {
+    if (!webApp || typeof webApp.openInvoice !== 'function') {
+      statusEl.textContent = 'این صفحه باید داخل برنامهٔ بله باز شود.';
+      return;
+    }
+    if (!params) {
+      statusEl.textContent = 'کد پرداخت پیدا نشد. از داخل ربات تلگرام دوباره روی دکمهٔ پرداخت بزنید.';
+      return;
+    }
+    hintEl.textContent = 'صفحهٔ پرداخت باز می‌شود…';
+    webApp.openInvoice(params, function (result) {
+      var status = result && result.status;
+      if (status === 'paid') {
+        statusEl.textContent = 'پرداخت انجام شد. به ربات تلگرام برگردید؛ دوره همان‌جا فعال می‌شود.';
+        hintEl.textContent = '✅ پرداخت موفق';
+        btn.style.display = 'none';
+      } else if (status === 'cancelled') {
+        statusEl.textContent = 'پرداخت لغو شد. هر وقت آماده بودید دوباره روی دکمهٔ پرداخت بزنید.';
+        hintEl.textContent = 'پرداخت انجام نشد';
+      } else if (status === 'failed') {
+        statusEl.textContent = 'پرداخت ناموفق بود. دوباره تلاش کنید یا از پشتیبانی داخل ربات تلگرام پیام بدهید.';
+        hintEl.textContent = 'پرداخت ناموفق';
+      } else if (status === 'pending') {
+        statusEl.textContent = 'پرداخت در حال پردازش است؛ نتیجه در ربات تلگرام اعلام می‌شود.';
+      }
+    });
+  }
+
+  btn.addEventListener('click', openPay);
+
+  if (webApp) {
+    try { webApp.ready(); } catch (e) {}
+    try { webApp.expand(); } catch (e) {}
+    // Open the payment sheet immediately so the buyer never sees a bot chat.
+    setTimeout(openPay, 350);
+  } else {
+    hintEl.textContent = 'برای پرداخت، این لینک را داخل برنامهٔ بله باز کنید.';
+  }
+})();
+</script>
+</body>
+</html>
