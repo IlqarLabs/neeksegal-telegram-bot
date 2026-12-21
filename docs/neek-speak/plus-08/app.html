@@ -1,0 +1,197 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEEK SPEAK – Powered by EFRL Method — درس پلاس ۰۸: عبارت‌های مؤدبانه و حرفه‌ای</title>
+<style>
+:root{--navy:#142A45;--blue:#2F618C;--gold:#C49A3C;--bg:#f2f6fa;--ink:#16283a}
+*{box-sizing:border-box}body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;font-weight:bold}
+header{background:linear-gradient(150deg,var(--navy) 55%,#1d3d5f);color:#fff;padding:22px 18px 16px}
+.brand{letter-spacing:3px;font-size:12px;color:#cfe0ef}header h1{margin:6px 0 0;font-size:28px}
+.en-title{direction:ltr;text-align:right;color:#d7e4f0;font-size:14px}
+.slogan{direction:ltr;text-align:right;color:var(--gold);font-style:italic;font-size:13px;margin-top:8px}
+.goldline{width:90px;height:5px;background:var(--gold);border-radius:3px;margin:12px 0 4px}
+nav{display:flex;gap:8px;padding:12px;position:sticky;top:0;background:var(--bg);z-index:5;overflow-x:auto}
+nav button{flex:1;min-width:110px;padding:11px 6px;border:2px solid var(--blue);background:#fff;color:var(--navy);border-radius:12px;font-family:inherit;font-size:15px;font-weight:bold;cursor:pointer}
+nav button.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+main{max-width:860px;margin:0 auto;padding:4px 14px 40px}section{display:none}section.active{display:block}
+.card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(20,42,69,.08)}
+.card h2{color:var(--navy);margin:0 0 8px;font-size:20px;border-bottom:3px solid var(--gold);padding-bottom:6px}
+.goal{background:var(--navy);color:#fff}.goal h2{color:#fff;border-color:var(--gold)}
+.en{direction:ltr;text-align:left}.phrase{direction:ltr;unicode-bidi:embed;color:var(--navy)}
+.badge{display:inline-block;padding:0 10px;border-radius:20px;color:#fff;font-size:12px;margin:0 4px}
+.formal{background:var(--navy)}.informal{background:#17806D}.street{background:#D96C1E}
+.say{border:2px solid var(--gold);background:#fbf3dd;border-radius:50%;width:42px;height:42px;font-size:19px;cursor:pointer;vertical-align:middle}
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.vocab{border:2px solid #d9e2ec;border-radius:14px;padding:12px}.vocab .w{font-size:20px;color:var(--navy)}
+.tile{width:74px;height:74px;background:#eef3f8;border-radius:14px;padding:8px}.tile svg{width:100%;height:100%}
+.chip{display:inline-block;margin:5px;padding:8px 14px;border:2px solid var(--blue);border-radius:12px;background:#eef3f8;cursor:pointer;font-family:inherit;font-weight:bold;font-size:16px}
+.chip.sel{background:var(--navy);color:#fff}
+.built{direction:ltr;text-align:left;font-size:22px;color:var(--navy);background:#fbf3dd;border-radius:12px;padding:14px;margin:12px 0;min-height:58px}
+.fc{text-align:center}.fc .tile{width:150px;height:150px;margin:10px auto}
+.fc .big{font-size:30px;color:var(--navy)}
+.btn{background:var(--navy);color:#fff;border:0;border-radius:12px;padding:11px 22px;font-family:inherit;font-weight:bold;font-size:16px;cursor:pointer;margin:5px}
+.btn.alt{background:#fff;color:var(--navy);border:2px solid var(--blue)}
+.opt{display:block;width:100%;text-align:left;direction:ltr;margin:7px 0;padding:11px;border:2px solid #d9e2ec;border-radius:12px;background:#fff;font-family:inherit;font-weight:bold;font-size:17px;cursor:pointer}
+.opt.ok{border-color:#2E7D52;background:#e3f0e8}.opt.no{border-color:#c0392b;background:#fdecea}
+.dlgline{padding:10px 12px;border-radius:12px;margin:8px 0;background:#f4f8fb}
+footer{text-align:center;color:#5a6b7a;padding:24px;font-size:13px}
+label.chk{display:block;padding:8px 0}
+</style></head><body>
+<header><div class="brand">NEEK SEGAL · NEEK SPEAK</div>
+<h1>درس پلاس ۰۸ ـ عبارت‌های مؤدبانه و حرفه‌ای</h1>
+<div class="en-title">Plus Lesson 08: Polite & Professional Expressions</div>
+<div class="goldline"></div>
+<div class="slogan">NEEK SPEAK – Powered by EFRL Method</div></header>
+<nav>
+<button data-tab="lesson" class="active">درس</button>
+<button data-tab="structures">ساختارها جمله‌ساز</button>
+<button data-tab="flashcards">فلش‌کارت عکس‌دار</button>
+<button data-tab="practice">تمرین تعاملی</button>
+<button data-tab="talk">مکالمه</button>
+<button data-tab="homework">تکلیف و خودارزیابی</button>
+</nav>
+<main>
+<section id="lesson" class="active">
+<div class="card goal"><h2>هدف ارتباطی درس</h2><p id="goal"></p></div>
+<div class="card"><h2>واژگان و عبارت‌های اصلی ـ روی 🔊 بزن و تکرار کن</h2><div class="vocab-grid" id="vocab"></div></div>
+<div class="card"><h2>بانک عبارت‌های جایگزین</h2><div id="alts"></div></div>
+</section>
+<section id="structures"><div class="card"><h2>ساختارها ـ جمله‌ساز</h2>
+<p>یک قالب انتخاب کن، بعد یک جمله بساز و با 🔊 گوش بده. خانه‌ها را عوض کن تا جمله‌های تازه بسازی.</p>
+<div id="frameBtns"></div><div id="frameInfo"></div><div id="rowBtns"></div>
+<div class="built" id="built">Choose a sentence…</div>
+<button class="btn" id="sayBuilt">🔊 گوش بده</button><span id="counter"></span></div></section>
+<section id="flashcards"><div class="card fc"><h2>فلش‌کارت عکس‌دار</h2>
+<div id="fcBox"></div>
+<button class="btn alt" id="fcPrev">قبلی</button>
+<button class="btn" id="fcFlip">برگردان کارت</button>
+<button class="btn alt" id="fcNext">بعدی</button>
+<p id="fcCount"></p></div></section>
+<section id="practice"><div class="card"><h2>تمرین تعاملی</h2><div id="quiz"></div><p id="score"></p></div></section>
+<section id="talk">
+<div class="card"><h2>مکالمهٔ نمونهٔ رسمی</h2><div id="dlg"></div></div>
+<div class="card"><h2>مکالمهٔ نمونهٔ دوستانه</h2><div id="dlg2"></div></div>
+<div class="card"><h2>کارت‌های ایفای نقش</h2><div id="rp"></div></div>
+</section>
+<section id="homework"><div class="card"><h2>تکلیف و خودارزیابی</h2>
+<p id="mission"></p>
+<label class="chk"><input type="checkbox" class="chkbox"> ۱۸ عبارت درس را با جملهٔ شخصی نوشتم.</label>
+<label class="chk"><input type="checkbox" class="chkbox"> برای هر قالب سه جملهٔ تازه با نشان لحن ساختم.</label>
+<label class="chk"><input type="checkbox" class="chkbox"> پادکست را گوش دادم و صدای ۶۰ تا ۹۰ ثانیه‌ای ضبط کردم.</label>
+<label class="chk"><input type="checkbox" class="chkbox" id="hwExtra"></label>
+<label class="chk"><input type="checkbox" class="chkbox"> مأموریت عملی را انجام دادم.</label>
+<label class="chk"><input type="checkbox" class="chkbox"> هر دو مکالمه را بدون متن اجرا می‌کنم.</label>
+<p id="progress"></p></div></section>
+</main>
+<footer>NEEK SEGAL Language Institute · NEEK SPEAK – Powered by EFRL Method<br>English for Real Life, Not Just English for the Classroom.</footer>
+<script>
+const D = {"num": 8, "fa_num": "۰۸", "title_en": "Polite & Professional Expressions", "title_fa": "عبارت‌های مؤدبانه و حرفه‌ای", "goal": "در پایان جلسه می‌توانی درخواست، عذرخواهی، خبر بد و تشکر را با لحن حرفه‌ای بگویی؛ در اداره، ایمیل و با افرادی که نمی‌شناسی، بدون اینکه خشک یا بی‌ادب به نظر برسی.", "vocab": [{"w": "Could you...?", "m": "می‌توانید...؟ (مؤدبانه)", "e": "Could you help me, please?", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"38\" r=\"20\" fill=\"#142A45\"/><path d=\"M20 84 Q50 58 80 84\" stroke=\"#C49A3C\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></svg>"}, {"w": "Would you mind...?", "m": "اشکالی دارد اگر...؟", "e": "Would you mind waiting a moment?", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M50 12 L60 40 L90 40 L66 58 L75 88 L50 70 L25 88 L34 58 L10 40 L40 40 Z\" fill=\"#2F618C\"/></svg>"}, {"w": "I was wondering if...", "m": "می‌خواستم بپرسم آیا...", "e": "I was wondering if you could help me.", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M50 84 C20 62 14 40 28 27 C40 16 50 26 50 34 C50 26 60 16 72 27 C86 40 80 62 50 84Z\" fill=\"#C49A3C\"/></svg>"}, {"w": "Please find attached", "m": "پیوست را ملاحظه بفرمایید", "e": "Please find attached the report.", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect x=\"18\" y=\"30\" width=\"64\" height=\"44\" rx=\"10\" fill=\"#2E7D52\"/><path d=\"M36 74 L36 90 L56 74\" fill=\"#2E7D52\"/><circle cx=\"36\" cy=\"52\" r=\"5\" fill=\"#fff\"/><circle cx=\"52\" cy=\"52\" r=\"5\" fill=\"#fff\"/><circle cx=\"68\" cy=\"52\" r=\"5\" fill=\"#fff\"/></svg>"}, {"w": "Thank you for...", "m": "ممنون بابت...", "e": "Thank you for your help.", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"36\" fill=\"none\" stroke=\"#7B4FA6\" stroke-width=\"7\"/><path d=\"M50 50 L50 30 M50 50 L66 58\" stroke=\"#142A45\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"}, {"w": "I apologize for the delay", "m": "بابت تأخیر عذرخواهی می‌کنم", "e": "I apologize for the delay.", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M16 78 L50 22 L84 78 Z\" fill=\"#D96C1E\"/><circle cx=\"50\" cy=\"58\" r=\"9\" fill=\"#fff\"/></svg>"}, {"w": "I'm afraid...", "m": "متأسفانه... (خبر بد)", "e": "I'm afraid I can't come today.", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M22 50 H66 M52 30 L74 50 L52 70\" stroke=\"#142A45\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"}, {"w": "Unfortunately", "m": "متأسفانه", "e": "Unfortunately, the shop is closed.", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"17\" fill=\"#2E7D52\"/><g stroke=\"#2F618C\" stroke-width=\"7\" stroke-linecap=\"round\"><path d=\"M50 10 V24 M50 76 V90 M10 50 H24 M76 50 H90 M22 22 L32 32 M68 68 L78 78 M78 22 L68 32 M32 68 L22 78\"/></g></svg>"}, {"w": "Would it be possible to...?", "m": "امکانش هست که...؟", "e": "Would it be possible to meet tomorrow?", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M18 82 V44 L50 18 L82 44 V82 Z\" fill=\"#C49A3C\"/><rect x=\"41\" y=\"58\" width=\"18\" height=\"24\" fill=\"#fff\"/></svg>"}, {"w": "Let me know", "m": "به من خبر بدهید", "e": "Let me know if you need anything.", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M20 70 Q35 30 50 70 Q65 30 80 70\" stroke=\"#2E7D52\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"24\" r=\"8\" fill=\"#D96C1E\"/></svg>"}, {"w": "at your convenience", "m": "در زمان مناسب برای شما", "e": "Reply at your convenience.", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect x=\"22\" y=\"18\" width=\"56\" height=\"64\" rx=\"8\" fill=\"#7B4FA6\"/><path d=\"M34 38 H66 M34 52 H66 M34 66 H54\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"}, {"w": "I appreciate it", "m": "قدرش را می‌دانم", "e": "I really appreciate your support.", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M50 14 a30 30 0 1 0 30 30\" fill=\"none\" stroke=\"#D96C1E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M80 24 V46 H58\" fill=\"none\" stroke=\"#2F618C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"}, {"w": "Sorry to bother you", "m": "ببخشید مزاحم می‌شوم", "e": "Sorry to bother you, but...", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"38\" cy=\"42\" r=\"17\" fill=\"#142A45\"/><circle cx=\"64\" cy=\"42\" r=\"17\" fill=\"#C49A3C\" fill-opacity=\".75\"/><path d=\"M16 84 Q50 60 84 84\" stroke=\"#142A45\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></svg>"}, {"w": "Excuse me", "m": "ببخشید (جلب توجه)", "e": "Excuse me, where is the station?", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M24 84 L44 44 L58 62 L76 26\" stroke=\"#2F618C\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M58 26 H76 V44\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"}, {"w": "as soon as possible", "m": "در اسرع وقت", "e": "I'll reply as soon as possible.", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><ellipse cx=\"50\" cy=\"52\" rx=\"36\" ry=\"24\" fill=\"#C49A3C\"/><circle cx=\"50\" cy=\"52\" r=\"11\" fill=\"#fff\"/><circle cx=\"50\" cy=\"52\" r=\"5\" fill=\"#7B4FA6\"/></svg>"}, {"w": "Looking forward to...", "m": "منتظر ... هستم", "e": "I'm looking forward to meeting you.", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M28 20 H72 V62 H44 L28 80 Z\" fill=\"#2E7D52\"/><path d=\"M40 36 H60 M40 48 H54\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"}, {"w": "Best regards", "m": "با احترام (پایان ایمیل)", "e": "Best regards, Sara Ahmadi", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M20 34 Q50 14 80 34 Q80 66 50 86 Q20 66 20 34Z\" fill=\"#7B4FA6\"/><path d=\"M36 50 L47 61 L66 40\" stroke=\"#fff\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"}, {"w": "With respect", "m": "با احترام (مخالفت نرم)", "e": "With respect, I disagree.", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"none\" stroke=\"#D96C1E\" stroke-width=\"7\"/><path d=\"M50 28 V50 L68 62\" stroke=\"#2F618C\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></svg>"}], "frames": [{"fa": "درخواست مؤدبانه", "pattern": "Could you + verb + noun, please?", "explain": "خانهٔ فعل و اسم را عوض کن. Could از Can مؤدبانه‌تر است و please را هرگز حذف نکن.", "rows": ["Could you help me, please?", "Could you send the file, please?", "Could you open the window, please?", "Could you repeat that, please?", "Could you check the report, please?", "Could you call me later, please?"], "extra": ["Can you help me?", "Give me a hand, will you?"]}, {"fa": "اجازه گرفتن نرم", "pattern": "Would you mind + verb-ing + noun?", "explain": "بعد از Would you mind فعل با ing می‌آید. پاسخ مثبتِ مؤدبانه: Not at all. یعنی «اصلاً اشکالی ندارد».", "rows": ["Would you mind waiting a moment?", "Would you mind opening the door?", "Would you mind closing the window?", "Would you mind helping me?", "Would you mind speaking more slowly?", "Would you mind moving your bag?"], "extra": ["Not at all, go ahead.", "Sure, no problem."]}, {"fa": "نرم‌ترین درخواست", "pattern": "I was wondering if you could + verb", "explain": "وقتی درخواست بزرگ است یا طرف مقابل بالاتر از توست، این قالب را به کار ببر؛ تقریباً هیچ‌وقت بی‌ادب شنیده نمی‌شود.", "rows": ["I was wondering if you could help me.", "I was wondering if you could check the report.", "I was wondering if we could meet tomorrow.", "I was wondering if you could send the file.", "I was wondering if I could leave early."], "extra": ["Would it be possible to meet tomorrow?", "Any chance you could help me?"]}, {"fa": "خبر بد را نرم گفتن", "pattern": "I'm afraid / Unfortunately + sentence", "explain": "خبر بد را بدون مقدمه نگو. این دو عبارت ضربه را کم می‌کنند و حرفه‌ای به نظر می‌رسی.", "rows": ["I'm afraid I can't come today.", "Unfortunately, the shop is closed now.", "I'm afraid we are fully booked tonight.", "Unfortunately, the flight is delayed by two hours.", "I'm afraid I don't know the answer."], "extra": ["Sorry, I can't make it today.", "Can't make it, sorry mate."]}, {"fa": "تشکر و عذرخواهی حرفه‌ای", "pattern": "Thank you for / I apologize for + noun or verb-ing", "explain": "بعد از for یا اسم می‌آید یا فعل با ing: Thank you for your help / for helping me.", "rows": ["Thank you for your help.", "Thank you for helping me.", "Thank you for your time.", "I apologize for the delay.", "I apologize for being late.", "I really appreciate your support."], "extra": ["Thanks a lot!", "Cheers, mate!"]}, {"fa": "پایان‌بندی و پیگیری", "pattern": "Looking forward to + noun/verb-ing · Let me know...", "explain": "ایمیل و مکالمهٔ کاری را با این دو قالب ببند: انتظار دیدار و دعوت به پاسخ. بعد از to فعل با ing می‌آید.", "rows": ["I'm looking forward to meeting you.", "I look forward to hearing from you.", "I'm looking forward to the meeting.", "I look forward to your reply.", "Let me know if you need anything.", "Please reply at your convenience."], "extra": ["See you soon!", "Best regards, Sara"]}], "alts": [{"title": "الف) درخواست کردن", "rows": [{"en": "I was wondering if you could help me.", "fa": "می‌خواستم بپرسم آیا می‌توانید کمکم کنید.", "r": "formal"}, {"en": "Could you send the file, please?", "fa": "می‌توانید فایل را بفرستید، لطفاً؟", "r": "formal"}, {"en": "Can you help me?", "fa": "می‌توانی کمکم کنی؟", "r": "informal"}, {"en": "Any chance you could help me?", "fa": "شانسی هست کمکم کنی؟", "r": "informal"}, {"en": "Give me a hand, will you?", "fa": "یه دستی برسون، باشه؟", "r": "street"}]}, {"title": "ب) عذرخواهی", "rows": [{"en": "I apologize for the delay.", "fa": "بابت تأخیر عذرخواهی می‌کنم.", "r": "formal"}, {"en": "Sorry to bother you, but I have a question.", "fa": "ببخشید مزاحم می‌شوم، اما سؤالی دارم.", "r": "formal"}, {"en": "Sorry I'm late.", "fa": "ببخشید دیر کردم.", "r": "informal"}, {"en": "My mistake, sorry.", "fa": "اشتباه از من بود، ببخشید.", "r": "informal"}, {"en": "My bad, sorry mate.", "fa": "تقصیر من بود، ببخش رفیق.", "r": "street"}]}, {"title": "ج) خبر بد و مخالفت نرم", "rows": [{"en": "I'm afraid I can't come today.", "fa": "متأسفانه امروز نمی‌توانم بیایم.", "r": "formal"}, {"en": "Unfortunately, we are fully booked.", "fa": "متأسفانه ظرفیت ما کامل است.", "r": "formal"}, {"en": "With respect, I disagree.", "fa": "با احترام، موافق نیستم.", "r": "formal"}, {"en": "Sorry, I can't make it today.", "fa": "ببخشید، امروز نمی‌رسم بیایم.", "r": "informal"}, {"en": "Can't make it, sorry.", "fa": "نمی‌رسم، ببخش.", "r": "street"}]}, {"title": "د) تشکر کردن", "rows": [{"en": "Thank you for your time.", "fa": "ممنون از وقتی که گذاشتید.", "r": "formal"}, {"en": "I really appreciate your support.", "fa": "واقعاً از حماییتان سپاسگزارم.", "r": "formal"}, {"en": "Thanks a lot!", "fa": "خیلی ممنون!", "r": "informal"}, {"en": "Thanks, that helps a lot.", "fa": "ممنون، خیلی کمک کرد.", "r": "informal"}, {"en": "Cheers, mate!", "fa": "دمت گرم رفیق!", "r": "street"}]}, {"title": "هـ) شروع و پایان ایمیل", "rows": [{"en": "Please find attached the report.", "fa": "گزارش پیوست را ملاحظه بفرمایید.", "r": "formal"}, {"en": "I look forward to hearing from you.", "fa": "منتظر پاسخ شما هستم.", "r": "formal"}, {"en": "Best regards, Sara Ahmadi", "fa": "با احترام، سارا احمدی", "r": "formal"}, {"en": "Let me know if you need anything.", "fa": "اگر چیزی لازم داشتید خبرم کنید.", "r": "formal"}, {"en": "Thanks, talk soon!", "fa": "ممنون، به‌زودی صحبت می‌کنیم!", "r": "informal"}]}, {"title": "و) پیگیری و زمان‌بندی", "rows": [{"en": "Would it be possible to meet tomorrow?", "fa": "امکانش هست فردا ملاقات کنیم؟", "r": "formal"}, {"en": "Please reply at your convenience.", "fa": "لطفاً در زمان مناسب خودتان پاسخ دهید.", "r": "formal"}, {"en": "I'll reply as soon as possible.", "fa": "در اسرع وقت پاسخ می‌دهم.", "r": "formal"}, {"en": "Let me know what time suits you.", "fa": "بگو چه ساعتی برایت مناسب است.", "r": "informal"}, {"en": "Text me when you're free.", "fa": "وقتی آزاد شدی پیام بده.", "r": "street"}]}], "dlg": [{"sp": "Sara", "t": "Good morning. Sorry to bother you, but I was wondering if you could check this report.", "r": "formal"}, {"sp": "Manager", "t": "Of course. Please find attached the latest figures as well.", "r": "formal"}, {"sp": "Sara", "t": "Thank you for your time. I apologize for the delay.", "r": "formal"}, {"sp": "Manager", "t": "No problem. I'm afraid I can't finish it today, unfortunately.", "r": "formal"}, {"sp": "Sara", "t": "That's fine. Please reply at your convenience.", "r": "formal"}, {"sp": "Manager", "t": "I will. I look forward to our meeting tomorrow.", "r": "formal"}], "dlg2": [{"sp": "Ali", "t": "Excuse me, could you help me for a second?", "r": "informal"}, {"sp": "Mina", "t": "Sure, no problem. What do you need?", "r": "informal"}, {"sp": "Ali", "t": "Would you mind opening this door? My hands are full.", "r": "informal"}, {"sp": "Mina", "t": "Not at all. There you go.", "r": "informal"}, {"sp": "Ali", "t": "Thanks a lot! I really appreciate it.", "r": "informal"}, {"sp": "Mina", "t": "Any time. Let me know if you need anything else.", "r": "informal"}], "mcq": [{"q": "___ you help me, please? (Could / Would mind / Afraid)", "a": "Could"}, {"q": "Would you mind ___ a moment? (waiting / wait / to wait)", "a": "waiting"}, {"q": "I'm ___ I can't come today. (afraid / sorry to bother / wondering)", "a": "afraid"}, {"q": "Thank you ___ your help. (for / to / of)", "a": "for"}, {"q": "I'm looking forward ___ meeting you. (to / for / at)", "a": "to"}, {"q": "Please find ___ the report. (attached / attach / attaching)", "a": "attached"}], "roleplay": [{"t": "کارت الف", "d": "در اداره‌ای؛ از مدیر مؤدبانه درخواست کن، بابت تأخیر عذرخواهی کن و زمان ملاقات بعدی را بپرس.", "r": "formal"}, {"t": "کارت ب", "d": "در کافه‌ای؛ مؤدبانه سفارش بده، کمک بخواه و تشکر کن.", "r": "informal"}, {"t": "کارت ج (سطح ۳)", "d": "خبر بد را به مشتری بگو، راه‌حل پیشنهاد بده و مکالمه را حرفه‌ای ببند.", "r": "formal"}], "mission": "این هفته یک ایمیل یا پیام کاری واقعی با دست‌کم چهار عبارت این درس بنویس و یک درخواست مؤدبانه را حضوری اجرا کن؛ در جدول ثبت کن.", "homework": "یک ایمیل کاری کامل بنویس: شروع، درخواست، تشکر و پایان‌بندی با عبارت‌های درس."};
+const REG = {formal:"رسمی", informal:"خودمانی", street:"خیابانی"};
+function speak(text){
+  const clean = text.replace(/[…_]/g,"").trim();
+  const u = new SpeechSynthesisUtterance(clean);
+  u.lang = "en-US"; u.rate = 0.85;
+  const vs = speechSynthesis.getVoices().filter(v => v.lang && v.lang.toLowerCase().startsWith("en"));
+  if (vs.length) u.voice = vs[0];
+  speechSynthesis.cancel(); speechSynthesis.speak(u);
+}
+function sayBtn(text){ const b=document.createElement("button"); b.className="say"; b.textContent="🔊"; b.title="گوش بده"; b.onclick=()=>speak(text); return b; }
+function badge(r){ return '<span class="badge '+r+'">'+REG[r]+"</span>"; }
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active")); b.classList.add("active");
+  document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));
+  document.getElementById(b.dataset.tab).classList.add("active");
+});
+document.getElementById("goal").textContent = D.goal;
+const vocabEl = document.getElementById("vocab");
+D.vocab.forEach(v=>{
+  const d=document.createElement("div"); d.className="vocab";
+  d.innerHTML='<div class="tile">'+v.icon+'</div><div class="w en">'+v.w+"</div>"+badge(v.r)+
+    "<div>"+v.m+'</div><div class="en">'+v.e+"</div>";
+  d.appendChild(sayBtn(v.w)); d.appendChild(sayBtn(v.e)); vocabEl.appendChild(d);
+});
+const altsEl=document.getElementById("alts");
+D.alts.forEach(g=>{
+  const h=document.createElement("h3"); h.textContent=g.title; altsEl.appendChild(h);
+  g.rows.forEach(r=>{
+    const d=document.createElement("div"); d.className="dlgline";
+    d.innerHTML='<span class="phrase">'+r.en+"</span> "+badge(r.r)+"<div>"+r.fa+"</div>";
+    d.appendChild(sayBtn(r.en)); altsEl.appendChild(d);
+  });
+});
+let curFrame=0, builtText="", made=0;
+const frameBtns=document.getElementById("frameBtns"), rowBtns=document.getElementById("rowBtns");
+function renderFrame(){
+  frameBtns.innerHTML=""; rowBtns.innerHTML="";
+  D.frames.forEach((f,i)=>{
+    const b=document.createElement("button"); b.className="chip"+(i===curFrame?" sel":"");
+    b.textContent=(i+1)+". "+f.fa; b.onclick=()=>{curFrame=i;renderFrame();}; frameBtns.appendChild(b);
+  });
+  const f=D.frames[curFrame];
+  document.getElementById("frameInfo").innerHTML='<p class="en"><b>'+f.pattern+"</b></p><p>"+f.explain+"</p>";
+  f.rows.concat(f.extra).forEach(s=>{
+    const b=document.createElement("button"); b.className="chip en"; b.textContent=s;
+    b.onclick=()=>{builtText=s;document.getElementById("built").textContent=s;made++;
+      document.getElementById("counter").textContent=" جمله‌های ساخته‌شده: "+made; speak(s);};
+    rowBtns.appendChild(b);
+  });
+}
+renderFrame();
+document.getElementById("sayBuilt").onclick=()=>{ if(builtText) speak(builtText); };
+let fcI=0, fcBack=false;
+function renderFc(){
+  const v=D.vocab[fcI];
+  document.getElementById("fcBox").innerHTML =
+    '<div class="tile">'+v.icon+"</div>" +
+    (fcBack ? '<div class="big">'+v.m+'</div><div class="en">'+v.w+"</div>"
+            : '<div class="big en">'+v.w+"</div>"+badge(v.r)+'<div class="en">'+v.e+"</div>");
+  const b=sayBtn(v.w); document.getElementById("fcBox").appendChild(b);
+  const b2=sayBtn(v.e); document.getElementById("fcBox").appendChild(b2);
+  document.getElementById("fcCount").textContent="کارت "+(fcI+1)+" از "+D.vocab.length;
+}
+renderFc();
+document.getElementById("fcFlip").onclick=()=>{fcBack=!fcBack;renderFc();};
+document.getElementById("fcNext").onclick=()=>{fcI=(fcI+1)%D.vocab.length;fcBack=false;renderFc();};
+document.getElementById("fcPrev").onclick=()=>{fcI=(fcI-1+D.vocab.length)%D.vocab.length;fcBack=false;renderFc();};
+let score=0, answered=0;
+const quizEl=document.getElementById("quiz");
+D.mcq.forEach((item,qi)=>{
+  const m=item.q.match(/^(.*?)\((.*)\)\s*$/);
+  const stem=m?m[1].trim():item.q, opts=m?m[2].split("/").map(s=>s.trim()):[item.a];
+  const p=document.createElement("p"); p.className="en"; p.textContent=(qi+1)+". "+stem; quizEl.appendChild(p);
+  opts.forEach(o=>{
+    const b=document.createElement("button"); b.className="opt"; b.textContent=o;
+    b.onclick=()=>{
+      if(b.disabled) return;
+      const ok = o===item.a;
+      b.classList.add(ok?"ok":"no");
+      if(ok){score++;} answered++;
+      b.parentNode.querySelectorAll(".opt").forEach(x=>x.disabled=true);
+      document.getElementById("score").textContent="امتیاز: "+score+" از "+D.mcq.length;
+      speak(stem.replace("___", item.a));
+    };
+    quizEl.appendChild(b);
+  });
+});
+function renderDlg(id, lines){
+  const el=document.getElementById(id);
+  lines.forEach(l=>{
+    const d=document.createElement("div"); d.className="dlgline en";
+    d.innerHTML="<b>"+l.sp+":</b> "+l.t+" "+badge(l.r);
+    d.appendChild(sayBtn(l.t)); el.appendChild(d);
+  });
+}
+renderDlg("dlg", D.dlg); renderDlg("dlg2", D.dlg2);
+const rpEl=document.getElementById("rp");
+D.roleplay.forEach(r=>{
+  const d=document.createElement("div"); d.className="dlgline";
+  d.innerHTML="<b>"+r.t+"</b> "+badge(r.r)+"<div>"+r.d+"</div>"; rpEl.appendChild(d);
+});
+document.getElementById("mission").textContent = D.mission;
+document.getElementById("hwExtra").parentNode.appendChild(document.createTextNode(" "+D.homework));
+function updProgress(){
+  const boxes=[...document.querySelectorAll(".chkbox")];
+  const done=boxes.filter(b=>b.checked).length;
+  document.getElementById("progress").textContent="پیشرفت: "+done+" از "+boxes.length;
+}
+document.querySelectorAll(".chkbox").forEach(b=>b.onchange=updProgress); updProgress();
+</script></body></html>

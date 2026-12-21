@@ -1,0 +1,197 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEEK SPEAK – Powered by EFRL Method — درس پلاس ۰۶: فعل‌های عبارتی در زندگی واقعی</title>
+<style>
+:root{--navy:#142A45;--blue:#2F618C;--gold:#C49A3C;--bg:#f2f6fa;--ink:#16283a}
+*{box-sizing:border-box}body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;font-weight:bold}
+header{background:linear-gradient(150deg,var(--navy) 55%,#1d3d5f);color:#fff;padding:22px 18px 16px}
+.brand{letter-spacing:3px;font-size:12px;color:#cfe0ef}header h1{margin:6px 0 0;font-size:28px}
+.en-title{direction:ltr;text-align:right;color:#d7e4f0;font-size:14px}
+.slogan{direction:ltr;text-align:right;color:var(--gold);font-style:italic;font-size:13px;margin-top:8px}
+.goldline{width:90px;height:5px;background:var(--gold);border-radius:3px;margin:12px 0 4px}
+nav{display:flex;gap:8px;padding:12px;position:sticky;top:0;background:var(--bg);z-index:5;overflow-x:auto}
+nav button{flex:1;min-width:110px;padding:11px 6px;border:2px solid var(--blue);background:#fff;color:var(--navy);border-radius:12px;font-family:inherit;font-size:15px;font-weight:bold;cursor:pointer}
+nav button.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+main{max-width:860px;margin:0 auto;padding:4px 14px 40px}section{display:none}section.active{display:block}
+.card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(20,42,69,.08)}
+.card h2{color:var(--navy);margin:0 0 8px;font-size:20px;border-bottom:3px solid var(--gold);padding-bottom:6px}
+.goal{background:var(--navy);color:#fff}.goal h2{color:#fff;border-color:var(--gold)}
+.en{direction:ltr;text-align:left}.phrase{direction:ltr;unicode-bidi:embed;color:var(--navy)}
+.badge{display:inline-block;padding:0 10px;border-radius:20px;color:#fff;font-size:12px;margin:0 4px}
+.formal{background:var(--navy)}.informal{background:#17806D}.street{background:#D96C1E}
+.say{border:2px solid var(--gold);background:#fbf3dd;border-radius:50%;width:42px;height:42px;font-size:19px;cursor:pointer;vertical-align:middle}
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.vocab{border:2px solid #d9e2ec;border-radius:14px;padding:12px}.vocab .w{font-size:20px;color:var(--navy)}
+.tile{width:74px;height:74px;background:#eef3f8;border-radius:14px;padding:8px}.tile svg{width:100%;height:100%}
+.chip{display:inline-block;margin:5px;padding:8px 14px;border:2px solid var(--blue);border-radius:12px;background:#eef3f8;cursor:pointer;font-family:inherit;font-weight:bold;font-size:16px}
+.chip.sel{background:var(--navy);color:#fff}
+.built{direction:ltr;text-align:left;font-size:22px;color:var(--navy);background:#fbf3dd;border-radius:12px;padding:14px;margin:12px 0;min-height:58px}
+.fc{text-align:center}.fc .tile{width:150px;height:150px;margin:10px auto}
+.fc .big{font-size:30px;color:var(--navy)}
+.btn{background:var(--navy);color:#fff;border:0;border-radius:12px;padding:11px 22px;font-family:inherit;font-weight:bold;font-size:16px;cursor:pointer;margin:5px}
+.btn.alt{background:#fff;color:var(--navy);border:2px solid var(--blue)}
+.opt{display:block;width:100%;text-align:left;direction:ltr;margin:7px 0;padding:11px;border:2px solid #d9e2ec;border-radius:12px;background:#fff;font-family:inherit;font-weight:bold;font-size:17px;cursor:pointer}
+.opt.ok{border-color:#2E7D52;background:#e3f0e8}.opt.no{border-color:#c0392b;background:#fdecea}
+.dlgline{padding:10px 12px;border-radius:12px;margin:8px 0;background:#f4f8fb}
+footer{text-align:center;color:#5a6b7a;padding:24px;font-size:13px}
+label.chk{display:block;padding:8px 0}
+</style></head><body>
+<header><div class="brand">NEEK SEGAL · NEEK SPEAK</div>
+<h1>درس پلاس ۰۶ ـ فعل‌های عبارتی در زندگی واقعی</h1>
+<div class="en-title">Plus Lesson 06: Phrasal Verbs in Real Life</div>
+<div class="goldline"></div>
+<div class="slogan">NEEK SPEAK – Powered by EFRL Method</div></header>
+<nav>
+<button data-tab="lesson" class="active">درس</button>
+<button data-tab="structures">ساختارها جمله‌ساز</button>
+<button data-tab="flashcards">فلش‌کارت عکس‌دار</button>
+<button data-tab="practice">تمرین تعاملی</button>
+<button data-tab="talk">مکالمه</button>
+<button data-tab="homework">تکلیف و خودارزیابی</button>
+</nav>
+<main>
+<section id="lesson" class="active">
+<div class="card goal"><h2>هدف ارتباطی درس</h2><p id="goal"></p></div>
+<div class="card"><h2>واژگان و عبارت‌های اصلی ـ روی 🔊 بزن و تکرار کن</h2><div class="vocab-grid" id="vocab"></div></div>
+<div class="card"><h2>بانک عبارت‌های جایگزین</h2><div id="alts"></div></div>
+</section>
+<section id="structures"><div class="card"><h2>ساختارها ـ جمله‌ساز</h2>
+<p>یک قالب انتخاب کن، بعد یک جمله بساز و با 🔊 گوش بده. خانه‌ها را عوض کن تا جمله‌های تازه بسازی.</p>
+<div id="frameBtns"></div><div id="frameInfo"></div><div id="rowBtns"></div>
+<div class="built" id="built">Choose a sentence…</div>
+<button class="btn" id="sayBuilt">🔊 گوش بده</button><span id="counter"></span></div></section>
+<section id="flashcards"><div class="card fc"><h2>فلش‌کارت عکس‌دار</h2>
+<div id="fcBox"></div>
+<button class="btn alt" id="fcPrev">قبلی</button>
+<button class="btn" id="fcFlip">برگردان کارت</button>
+<button class="btn alt" id="fcNext">بعدی</button>
+<p id="fcCount"></p></div></section>
+<section id="practice"><div class="card"><h2>تمرین تعاملی</h2><div id="quiz"></div><p id="score"></p></div></section>
+<section id="talk">
+<div class="card"><h2>مکالمهٔ نمونهٔ رسمی</h2><div id="dlg"></div></div>
+<div class="card"><h2>مکالمهٔ نمونهٔ دوستانه</h2><div id="dlg2"></div></div>
+<div class="card"><h2>کارت‌های ایفای نقش</h2><div id="rp"></div></div>
+</section>
+<section id="homework"><div class="card"><h2>تکلیف و خودارزیابی</h2>
+<p id="mission"></p>
+<label class="chk"><input type="checkbox" class="chkbox"> ۱۸ عبارت درس را با جملهٔ شخصی نوشتم.</label>
+<label class="chk"><input type="checkbox" class="chkbox"> برای هر قالب سه جملهٔ تازه با نشان لحن ساختم.</label>
+<label class="chk"><input type="checkbox" class="chkbox"> پادکست را گوش دادم و صدای ۶۰ تا ۹۰ ثانیه‌ای ضبط کردم.</label>
+<label class="chk"><input type="checkbox" class="chkbox" id="hwExtra"></label>
+<label class="chk"><input type="checkbox" class="chkbox"> مأموریت عملی را انجام دادم.</label>
+<label class="chk"><input type="checkbox" class="chkbox"> هر دو مکالمه را بدون متن اجرا می‌کنم.</label>
+<p id="progress"></p></div></section>
+</main>
+<footer>NEEK SEGAL Language Institute · NEEK SPEAK – Powered by EFRL Method<br>English for Real Life, Not Just English for the Classroom.</footer>
+<script>
+const D = {"num": 6, "fa_num": "۰۶", "title_en": "Phrasal Verbs in Real Life", "title_fa": "فعل‌های عبارتی در زندگی واقعی", "goal": "در پایان جلسه می‌توانی با فعل‌های عبارتیِ پرکاربرد، روزت، برنامه‌هایت و مشکل‌های کوچک زندگی را طبیعی تعریف کنی؛ مثل یک انگلیسی‌زبان واقعی، نه با ترجمهٔ کلمه‌به‌کلمه.", "vocab": [{"w": "wake up", "m": "بیدار شدن", "e": "I wake up at six every day.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"38\" r=\"20\" fill=\"#142A45\"/><path d=\"M20 84 Q50 58 80 84\" stroke=\"#C49A3C\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></svg>"}, {"w": "get up", "m": "از تخت بلند شدن", "e": "I get up ten minutes later.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M50 12 L60 40 L90 40 L66 58 L75 88 L50 70 L25 88 L34 58 L10 40 L40 40 Z\" fill=\"#2F618C\"/></svg>"}, {"w": "pick up", "m": "سوار کردن / برداشتن", "e": "Can you pick me up at seven?", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M50 84 C20 62 14 40 28 27 C40 16 50 26 50 34 C50 26 60 16 72 27 C86 40 80 62 50 84Z\" fill=\"#C49A3C\"/></svg>"}, {"w": "drop off", "m": "پیاده کردن / رساندن", "e": "I'll drop you off at the station.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect x=\"18\" y=\"30\" width=\"64\" height=\"44\" rx=\"10\" fill=\"#2E7D52\"/><path d=\"M36 74 L36 90 L56 74\" fill=\"#2E7D52\"/><circle cx=\"36\" cy=\"52\" r=\"5\" fill=\"#fff\"/><circle cx=\"52\" cy=\"52\" r=\"5\" fill=\"#fff\"/><circle cx=\"68\" cy=\"52\" r=\"5\" fill=\"#fff\"/></svg>"}, {"w": "put off", "m": "به تعویق انداختن", "e": "Don't put off your homework.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"36\" fill=\"none\" stroke=\"#7B4FA6\" stroke-width=\"7\"/><path d=\"M50 50 L50 30 M50 50 L66 58\" stroke=\"#142A45\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"}, {"w": "carry on", "m": "ادامه دادن", "e": "Carry on, you're doing well.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M16 78 L50 22 L84 78 Z\" fill=\"#D96C1E\"/><circle cx=\"50\" cy=\"58\" r=\"9\" fill=\"#fff\"/></svg>"}, {"w": "give up", "m": "تسلیم شدن / ترک کردن", "e": "Never give up learning.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M22 50 H66 M52 30 L74 50 L52 70\" stroke=\"#142A45\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"}, {"w": "look for", "m": "دنبال چیزی گشتن", "e": "I'm looking for my keys.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"17\" fill=\"#2E7D52\"/><g stroke=\"#2F618C\" stroke-width=\"7\" stroke-linecap=\"round\"><path d=\"M50 10 V24 M50 76 V90 M10 50 H24 M76 50 H90 M22 22 L32 32 M68 68 L78 78 M78 22 L68 32 M32 68 L22 78\"/></g></svg>"}, {"w": "look after", "m": "مراقبت کردن از", "e": "She looks after her little brother.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M18 82 V44 L50 18 L82 44 V82 Z\" fill=\"#C49A3C\"/><rect x=\"41\" y=\"58\" width=\"18\" height=\"24\" fill=\"#fff\"/></svg>"}, {"w": "find out", "m": "فهمیدن / متوجه شدن", "e": "I found out the truth yesterday.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M20 70 Q35 30 50 70 Q65 30 80 70\" stroke=\"#2E7D52\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"24\" r=\"8\" fill=\"#D96C1E\"/></svg>"}, {"w": "turn on", "m": "روشن کردن", "e": "Turn on the light, please.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect x=\"22\" y=\"18\" width=\"56\" height=\"64\" rx=\"8\" fill=\"#7B4FA6\"/><path d=\"M34 38 H66 M34 52 H66 M34 66 H54\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"}, {"w": "turn off", "m": "خاموش کردن", "e": "Turn off the TV, please.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M50 14 a30 30 0 1 0 30 30\" fill=\"none\" stroke=\"#D96C1E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M80 24 V46 H58\" fill=\"none\" stroke=\"#2F618C\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"}, {"w": "run out of", "m": "تمام کردن / ته کشیدن", "e": "We've run out of milk.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"38\" cy=\"42\" r=\"17\" fill=\"#142A45\"/><circle cx=\"64\" cy=\"42\" r=\"17\" fill=\"#C49A3C\" fill-opacity=\".75\"/><path d=\"M16 84 Q50 60 84 84\" stroke=\"#142A45\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></svg>"}, {"w": "get along with", "m": "با کسی خوب کنار آمدن", "e": "I get along with my colleagues.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M24 84 L44 44 L58 62 L76 26\" stroke=\"#2F618C\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M58 26 H76 V44\" fill=\"none\" stroke=\"#2E7D52\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"}, {"w": "deal with", "m": "رسیدگی کردن به / کنار آمدن با", "e": "I deal with customers every day.", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><ellipse cx=\"50\" cy=\"52\" rx=\"36\" ry=\"24\" fill=\"#C49A3C\"/><circle cx=\"50\" cy=\"52\" r=\"11\" fill=\"#fff\"/><circle cx=\"50\" cy=\"52\" r=\"5\" fill=\"#7B4FA6\"/></svg>"}, {"w": "set up", "m": "راه انداختن / ترتیب دادن", "e": "Let's set up a meeting for Monday.", "r": "formal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M28 20 H72 V62 H44 L28 80 Z\" fill=\"#2E7D52\"/><path d=\"M40 36 H60 M40 48 H54\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"}, {"w": "come back", "m": "برگشتن", "e": "I'll come back at five.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M20 34 Q50 14 80 34 Q80 66 50 86 Q20 66 20 34Z\" fill=\"#7B4FA6\"/><path d=\"M36 50 L47 61 L66 40\" stroke=\"#fff\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"}, {"w": "go out", "m": "بیرون رفتن", "e": "We go out on Friday evenings.", "r": "informal", "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"34\" fill=\"none\" stroke=\"#D96C1E\" stroke-width=\"7\"/><path d=\"M50 28 V50 L68 62\" stroke=\"#2F618C\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></svg>"}], "frames": [{"fa": "شروع روز", "pattern": "I + phrasal verb + adverb (time)", "explain": "خانهٔ فعل عبارتی و خانهٔ قید زمان را عوض کن. دقت کن: wake up یعنی چشم باز کردن، get up یعنی از تخت بلند شدن؛ این دو یکی نیستند.", "rows": ["I wake up at six every day.", "I get up at half past six.", "I wake up early on workdays.", "I get up late on Fridays.", "I come back home at five.", "I go out in the evening.", "I wake up before my alarm."], "extra": ["What time do you get up?", "I slept in this morning."]}, {"fa": "سوار کردن و رساندن", "pattern": "pick up / drop off + noun (person/place)", "explain": "خانهٔ اسم شخص یا مکان را عوض کن. ضمیر وسط فعل می‌نشیند: pick me up، نه pick up me.", "rows": ["Can you pick me up at seven?", "I pick up the children at four.", "I'll drop you off at the station.", "Please pick up the package today.", "She dropped off the documents.", "I picked up my friend from the airport."], "extra": ["I'll pick you up outside.", "Hop in, I'll drop you off."]}, {"fa": "عقب انداختن یا ادامه دادن", "pattern": "put off / carry on / give up + noun or verb-ing", "explain": "بعد از این سه فعل، یا اسم می‌آید یا فعل با ing: put off the meeting / put off studying. هرگز نگو put off to study.", "rows": ["We put off the meeting until Monday.", "Don't put off studying.", "Carry on working, please.", "He gave up smoking last year.", "Never give up learning English.", "Let's carry on with the lesson.", "They put off the decision again."], "extra": ["Keep going, don't give up!", "We need to postpone the meeting."]}, {"fa": "گشتن، مراقبت کردن، فهمیدن", "pattern": "look for / look after / find out + noun", "explain": "سه فعل با look و find که معنی‌شان کاملاً فرق دارد. خانهٔ اسم را عوض کن و هر سه را در جمله‌های واقعی تمرین کن.", "rows": ["I'm looking for my keys.", "She is looking for a new job.", "She looks after her little brother.", "He looks after the shop on Fridays.", "I found out the answer online.", "How did you find out about the course?"], "extra": ["What are you looking for?", "I need to find out the price."]}, {"fa": "روشن، خاموش، تمام‌شده", "pattern": "turn on/off + noun · run out of + noun", "explain": "برای وسایل برقی turn on/off و برای تمام‌شدن مواد و چیزها run out of. خانهٔ اسم را عوض کن.", "rows": ["Turn on the light, please.", "Turn off the TV, please.", "She turned on the computer.", "We've run out of milk.", "We're running out of time.", "He ran out of money on the trip."], "extra": ["The battery ran out.", "Switch it off, please."]}, {"fa": "کنار آمدن و رسیدگی کردن", "pattern": "get along with / deal with + noun", "explain": "get along with برای رابطه با آدم‌ها و deal with برای مشکل و کار. این دو، پل تو به مکالمهٔ کاریِ طبیعی‌اند.", "rows": ["I get along with my colleagues.", "She gets along with her sister.", "I deal with customers every day.", "We need to deal with the problem.", "He deals with complaints calmly.", "He gets along with everyone."], "extra": ["We get on really well.", "I'll deal with it right away."]}], "alts": [{"title": "الف) شروع و پایان روز", "rows": [{"en": "I wake up at six and get up at half past six.", "fa": "ساعت شش بیدار می‌شوم و شش‌ونیم بلند می‌شوم.", "r": "informal"}, {"en": "I usually get up early on workdays.", "fa": "روزهای کاری معمولاً زود بلند می‌شوم.", "r": "informal"}, {"en": "I slept in this morning.", "fa": "امروز صبح تا دیر وقت خوابیدم.", "r": "street"}, {"en": "I'll come back at five.", "fa": "ساعت پنج برمی‌گردم.", "r": "informal"}, {"en": "We go out on Friday evenings.", "fa": "جمعه‌شب‌ها بیرون می‌رویم.", "r": "informal"}]}, {"title": "ب) عقب انداختن و ادامه دادن", "rows": [{"en": "We need to postpone the meeting until Monday.", "fa": "لازم است جلسه را تا دوشنبه به تعویق بیندازیم.", "r": "formal"}, {"en": "Let's put off the decision until tomorrow.", "fa": "تصمیم را تا فردا عقب بیندازیم.", "r": "informal"}, {"en": "Carry on, you're doing really well.", "fa": "ادامه بده، خیلی خوب داری پیش می‌روی.", "r": "informal"}, {"en": "Don't give up now!", "fa": "حالا تسلیم نشو!", "r": "informal"}, {"en": "Keep going, almost there!", "fa": "ادامه بده، تقریباً رسیدیم!", "r": "street"}]}, {"title": "ج) گشتن و کمک خواستن", "rows": [{"en": "Could you help me look for the file?", "fa": "می‌توانید کمک کنید فایل را پیدا کنم؟", "r": "formal"}, {"en": "I'm looking for my keys.", "fa": "دنبال کلیدهایم می‌گردم.", "r": "informal"}, {"en": "Can you look after my bag for a minute?", "fa": "می‌توانی یک دقیقه مراقب کیفم باشی؟", "r": "informal"}, {"en": "I found out about it yesterday.", "fa": "دیروز از آن باخبر شدم.", "r": "informal"}, {"en": "Any luck finding it?", "fa": "پیداش کردی بالاخره؟", "r": "street"}]}, {"title": "د) وسایل و تمام‌شدن چیزها", "rows": [{"en": "Please turn off the lights when you leave.", "fa": "لطفاً هنگام خروج چراغ‌ها را خاموش کنید.", "r": "formal"}, {"en": "Turn on the light, please.", "fa": "لطفاً چراغ را روشن کن.", "r": "informal"}, {"en": "We've run out of coffee.", "fa": "قهوه‌مان تمام شده است.", "r": "informal"}, {"en": "We're running out of time.", "fa": "وقتمان دارد تمام می‌شود.", "r": "informal"}, {"en": "My phone died.", "fa": "گوشی‌ام خاموش شد. (باتری تمام شد)", "r": "street"}]}, {"title": "هـ) رابطه و کار", "rows": [{"en": "I deal with customers every day.", "fa": "هر روز با مشتری‌ها سروکار دارم.", "r": "formal"}, {"en": "Let's set up a meeting for Monday.", "fa": "برای دوشنبه یک جلسه ترتیب بدهیم.", "r": "formal"}, {"en": "I get along with my colleagues.", "fa": "با همکارهایم خوب کنار می‌آیم.", "r": "informal"}, {"en": "We get on really well.", "fa": "با هم خیلی خوب کنار می‌آییم.", "r": "informal"}, {"en": "We hit it off right away.", "fa": "از همان اول با هم جور شدیم.", "r": "street"}]}, {"title": "و) تشویق کردن", "rows": [{"en": "Please carry on with your work.", "fa": "لطفاً به کارتان ادامه دهید.", "r": "formal"}, {"en": "Carry on, you're doing well.", "fa": "ادامه بده، خوب داری پیش می‌روی.", "r": "informal"}, {"en": "Never give up.", "fa": "هرگز تسلیم نشو.", "r": "informal"}, {"en": "Keep it up!", "fa": "همین‌طور ادامه بده!", "r": "informal"}, {"en": "Don't quit now!", "fa": "حالا ولش نکن!", "r": "street"}]}], "dlg": [{"sp": "Manager", "t": "Good morning. We need to set up a meeting with the new client.", "r": "formal"}, {"sp": "Sara", "t": "Of course. Shall I deal with the invitations today?", "r": "formal"}, {"sp": "Manager", "t": "Yes, please. And we may need to put off Thursday's session.", "r": "formal"}, {"sp": "Sara", "t": "I'll find out if everyone is available on Monday.", "r": "formal"}, {"sp": "Manager", "t": "Thank you. Please carry on with the report as well.", "r": "formal"}, {"sp": "Sara", "t": "Certainly. I'll come back to you before five.", "r": "formal"}], "dlg2": [{"sp": "Ali", "t": "Hey! What time do you get up tomorrow?", "r": "informal"}, {"sp": "Mina", "t": "I wake up at six. Can you pick me up at seven?", "r": "informal"}, {"sp": "Ali", "t": "Sure. I'll drop you off at the institute.", "r": "informal"}, {"sp": "Mina", "t": "Thanks! Oh no, we've run out of coffee again.", "r": "informal"}, {"sp": "Ali", "t": "Don't worry, we'll go out and get some.", "r": "informal"}, {"sp": "Mina", "t": "Great. And don't put off your homework again!", "r": "informal"}, {"sp": "Ali", "t": "I won't give up this time, I promise.", "r": "informal"}], "mcq": [{"q": "I ___ at six every day. (wake up / wake on / wake off)", "a": "wake up"}, {"q": "Don't put ___ your homework. (off / on / out)", "a": "off"}, {"q": "We've run ___ of milk. (out / off / up)", "a": "out"}, {"q": "She looks ___ her little brother. (after / for / up)", "a": "after"}, {"q": "Can you pick me ___ at seven? (up / off / out)", "a": "up"}, {"q": "Never give ___ learning. (up / on / after)", "a": "up"}], "roleplay": [{"t": "کارت الف", "d": "روزت را با پنج فعل عبارتی تعریف کن: بیدار شدن، بلند شدن، بیرون رفتن، برگشتن و یک کار که عقب نمی‌اندازی.", "r": "informal"}, {"t": "کارت ب", "d": "کارمند اداره‌ای؛ جلسه‌ای ترتیب بده، یک جلسه را عقب بینداز و بگو با مشتری‌ها سروکار داری.", "r": "formal"}, {"t": "کارت ج (سطح ۳)", "d": "دوستت می‌خواهد زبان را رها کند؛ او را تشویق کن، راه‌حل بده و برای فردا برنامه بچین.", "r": "informal"}], "mission": "امروز در دو دقیقه، روز واقعی‌ات را با دست‌کم شش فعل عبارتی برای یک نفر تعریف کن و از او سه سؤال با فعل عبارتی بپرس. هر بار در جدول ثبت کن.", "homework": "یک دفترچهٔ فعل عبارتی بساز: هر روز سه فعل تازه با جملهٔ خودت به آن اضافه کن."};
+const REG = {formal:"رسمی", informal:"خودمانی", street:"خیابانی"};
+function speak(text){
+  const clean = text.replace(/[…_]/g,"").trim();
+  const u = new SpeechSynthesisUtterance(clean);
+  u.lang = "en-US"; u.rate = 0.85;
+  const vs = speechSynthesis.getVoices().filter(v => v.lang && v.lang.toLowerCase().startsWith("en"));
+  if (vs.length) u.voice = vs[0];
+  speechSynthesis.cancel(); speechSynthesis.speak(u);
+}
+function sayBtn(text){ const b=document.createElement("button"); b.className="say"; b.textContent="🔊"; b.title="گوش بده"; b.onclick=()=>speak(text); return b; }
+function badge(r){ return '<span class="badge '+r+'">'+REG[r]+"</span>"; }
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active")); b.classList.add("active");
+  document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));
+  document.getElementById(b.dataset.tab).classList.add("active");
+});
+document.getElementById("goal").textContent = D.goal;
+const vocabEl = document.getElementById("vocab");
+D.vocab.forEach(v=>{
+  const d=document.createElement("div"); d.className="vocab";
+  d.innerHTML='<div class="tile">'+v.icon+'</div><div class="w en">'+v.w+"</div>"+badge(v.r)+
+    "<div>"+v.m+'</div><div class="en">'+v.e+"</div>";
+  d.appendChild(sayBtn(v.w)); d.appendChild(sayBtn(v.e)); vocabEl.appendChild(d);
+});
+const altsEl=document.getElementById("alts");
+D.alts.forEach(g=>{
+  const h=document.createElement("h3"); h.textContent=g.title; altsEl.appendChild(h);
+  g.rows.forEach(r=>{
+    const d=document.createElement("div"); d.className="dlgline";
+    d.innerHTML='<span class="phrase">'+r.en+"</span> "+badge(r.r)+"<div>"+r.fa+"</div>";
+    d.appendChild(sayBtn(r.en)); altsEl.appendChild(d);
+  });
+});
+let curFrame=0, builtText="", made=0;
+const frameBtns=document.getElementById("frameBtns"), rowBtns=document.getElementById("rowBtns");
+function renderFrame(){
+  frameBtns.innerHTML=""; rowBtns.innerHTML="";
+  D.frames.forEach((f,i)=>{
+    const b=document.createElement("button"); b.className="chip"+(i===curFrame?" sel":"");
+    b.textContent=(i+1)+". "+f.fa; b.onclick=()=>{curFrame=i;renderFrame();}; frameBtns.appendChild(b);
+  });
+  const f=D.frames[curFrame];
+  document.getElementById("frameInfo").innerHTML='<p class="en"><b>'+f.pattern+"</b></p><p>"+f.explain+"</p>";
+  f.rows.concat(f.extra).forEach(s=>{
+    const b=document.createElement("button"); b.className="chip en"; b.textContent=s;
+    b.onclick=()=>{builtText=s;document.getElementById("built").textContent=s;made++;
+      document.getElementById("counter").textContent=" جمله‌های ساخته‌شده: "+made; speak(s);};
+    rowBtns.appendChild(b);
+  });
+}
+renderFrame();
+document.getElementById("sayBuilt").onclick=()=>{ if(builtText) speak(builtText); };
+let fcI=0, fcBack=false;
+function renderFc(){
+  const v=D.vocab[fcI];
+  document.getElementById("fcBox").innerHTML =
+    '<div class="tile">'+v.icon+"</div>" +
+    (fcBack ? '<div class="big">'+v.m+'</div><div class="en">'+v.w+"</div>"
+            : '<div class="big en">'+v.w+"</div>"+badge(v.r)+'<div class="en">'+v.e+"</div>");
+  const b=sayBtn(v.w); document.getElementById("fcBox").appendChild(b);
+  const b2=sayBtn(v.e); document.getElementById("fcBox").appendChild(b2);
+  document.getElementById("fcCount").textContent="کارت "+(fcI+1)+" از "+D.vocab.length;
+}
+renderFc();
+document.getElementById("fcFlip").onclick=()=>{fcBack=!fcBack;renderFc();};
+document.getElementById("fcNext").onclick=()=>{fcI=(fcI+1)%D.vocab.length;fcBack=false;renderFc();};
+document.getElementById("fcPrev").onclick=()=>{fcI=(fcI-1+D.vocab.length)%D.vocab.length;fcBack=false;renderFc();};
+let score=0, answered=0;
+const quizEl=document.getElementById("quiz");
+D.mcq.forEach((item,qi)=>{
+  const m=item.q.match(/^(.*?)\((.*)\)\s*$/);
+  const stem=m?m[1].trim():item.q, opts=m?m[2].split("/").map(s=>s.trim()):[item.a];
+  const p=document.createElement("p"); p.className="en"; p.textContent=(qi+1)+". "+stem; quizEl.appendChild(p);
+  opts.forEach(o=>{
+    const b=document.createElement("button"); b.className="opt"; b.textContent=o;
+    b.onclick=()=>{
+      if(b.disabled) return;
+      const ok = o===item.a;
+      b.classList.add(ok?"ok":"no");
+      if(ok){score++;} answered++;
+      b.parentNode.querySelectorAll(".opt").forEach(x=>x.disabled=true);
+      document.getElementById("score").textContent="امتیاز: "+score+" از "+D.mcq.length;
+      speak(stem.replace("___", item.a));
+    };
+    quizEl.appendChild(b);
+  });
+});
+function renderDlg(id, lines){
+  const el=document.getElementById(id);
+  lines.forEach(l=>{
+    const d=document.createElement("div"); d.className="dlgline en";
+    d.innerHTML="<b>"+l.sp+":</b> "+l.t+" "+badge(l.r);
+    d.appendChild(sayBtn(l.t)); el.appendChild(d);
+  });
+}
+renderDlg("dlg", D.dlg); renderDlg("dlg2", D.dlg2);
+const rpEl=document.getElementById("rp");
+D.roleplay.forEach(r=>{
+  const d=document.createElement("div"); d.className="dlgline";
+  d.innerHTML="<b>"+r.t+"</b> "+badge(r.r)+"<div>"+r.d+"</div>"; rpEl.appendChild(d);
+});
+document.getElementById("mission").textContent = D.mission;
+document.getElementById("hwExtra").parentNode.appendChild(document.createTextNode(" "+D.homework));
+function updProgress(){
+  const boxes=[...document.querySelectorAll(".chkbox")];
+  const done=boxes.filter(b=>b.checked).length;
+  document.getElementById("progress").textContent="پیشرفت: "+done+" از "+boxes.length;
+}
+document.querySelectorAll(".chkbox").forEach(b=>b.onchange=updProgress); updProgress();
+</script></body></html>
