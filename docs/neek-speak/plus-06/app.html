@@ -35,7 +35,37 @@ main{max-width:860px;margin:0 auto;padding:4px 14px 40px}section{display:none}se
 .dlgline{padding:10px 12px;border-radius:12px;margin:8px 0;background:#f4f8fb}
 footer{text-align:center;color:#5a6b7a;padding:24px;font-size:13px}
 label.chk{display:block;padding:8px 0}
-</style></head><body>
+</style><style id="viewonly-css">
+.viewer{position:relative;margin-top:12px;border:2px solid #C49A3C;border-radius:12px;overflow:hidden;background:#142A45}
+.viewer iframe{width:100%;height:78vh;border:0;display:block}
+.viewer .wm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;transform:rotate(-24deg);font-size:clamp(20px,4vw,42px);font-weight:800;color:rgba(196,154,60,.20);text-align:center;letter-spacing:1px}
+details.viewbox{margin-top:10px}details.viewbox summary{cursor:pointer;display:inline-block;background:#142A45;color:#fff;padding:10px 22px;border-radius:10px;font-weight:700}
+details.viewbox summary:hover{background:#2F618C}
+html.locked body>*:not(#neek-gate){display:none!important}
+#neek-gate{position:fixed;inset:0;z-index:99999;background:linear-gradient(150deg,#142A45 55%,#1d3d5f);display:flex;align-items:center;justify-content:center;font-family:Vazirmatn,Tahoma,sans-serif;padding:20px}
+#neek-gate .box{background:#fff;border-radius:18px;padding:34px 30px;max-width:400px;width:100%;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+#neek-gate h1{color:#142A45;margin:0 0 6px;font-size:26px;letter-spacing:2px}
+#neek-gate .tag{color:#C49A3C;font-weight:700;margin-bottom:18px}
+#neek-gate p{color:#22303e;line-height:1.9}
+#neek-gate input{width:100%;padding:13px;font-size:18px;border:2px solid #2F618C;border-radius:10px;text-align:center;direction:ltr;box-sizing:border-box}
+#neek-gate button{width:100%;margin-top:14px;padding:13px;font-size:18px;font-weight:800;background:#C49A3C;color:#142A45;border:0;border-radius:10px;cursor:pointer}
+#neek-gate .err{color:#b00020;min-height:28px;font-weight:700}
+</style><script>try{if(sessionStorage.getItem("neek_unlocked")!=="1")document.documentElement.classList.add("locked")}catch(e){document.documentElement.classList.add("locked")}</script></head><body><div id="neek-gate" dir="rtl"><div class="box"><h1>NEEK SPEAK</h1><div class="tag">Powered by EFRL Method</div><p>🔒 این دوره فقط برای مشاهده است.<br>برای ورود، رمز را وارد کنید.</p><input id="neek-pw" type="password" placeholder="رمز عبور" autocomplete="off"><div class="err" id="neek-err"></div><button id="neek-btn" type="button">ورود</button></div></div>
+<script>
+(function(){var H="081eabae00554d9ef73aba4c7a97e96e05e9a115e838830efad65525792c5025";
+document.addEventListener("contextmenu",function(e){e.preventDefault()});document.addEventListener("dragstart",function(e){e.preventDefault()});
+function unlocked(){try{return sessionStorage.getItem("neek_unlocked")==="1"}catch(e){return false}}
+if(unlocked()){document.documentElement.classList.remove("locked");var g=document.getElementById("neek-gate");if(g)g.remove();return}
+document.documentElement.classList.add("locked");
+async function check(){var v=document.getElementById("neek-pw").value.trim();
+var buf=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v));
+var hex=[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,"0")).join("");
+if(hex===H){try{sessionStorage.setItem("neek_unlocked","1")}catch(e){}document.documentElement.classList.remove("locked");document.getElementById("neek-gate").remove();}
+else{document.getElementById("neek-err").textContent="رمز نادرست است؛ دوباره تلاش کنید.";}}
+document.getElementById("neek-btn").addEventListener("click",check);
+document.getElementById("neek-pw").addEventListener("keydown",function(e){if(e.key==="Enter")check()});
+})();
+</script>
 <header><div class="brand">NEEK SEGAL · NEEK SPEAK</div>
 <h1>درس پلاس ۰۶ ـ فعل‌های عبارتی در زندگی واقعی</h1>
 <div class="en-title">Plus Lesson 06: Phrasal Verbs in Real Life</div>

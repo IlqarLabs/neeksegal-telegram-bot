@@ -18,7 +18,37 @@ img.cover{width:220px;border-radius:16px;display:block;margin:10px 0}
 audio{width:100%;margin:10px 0}
 footer{text-align:center;color:#5a6b7a;padding:24px;font-size:13px}
 .tagline{direction:ltr;color:var(--navy);font-size:16px}
-</style></head><body>
+</style><style id="viewonly-css">
+.viewer{position:relative;margin-top:12px;border:2px solid #C49A3C;border-radius:12px;overflow:hidden;background:#142A45}
+.viewer iframe{width:100%;height:78vh;border:0;display:block}
+.viewer .wm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;transform:rotate(-24deg);font-size:clamp(20px,4vw,42px);font-weight:800;color:rgba(196,154,60,.20);text-align:center;letter-spacing:1px}
+details.viewbox{margin-top:10px}details.viewbox summary{cursor:pointer;display:inline-block;background:#142A45;color:#fff;padding:10px 22px;border-radius:10px;font-weight:700}
+details.viewbox summary:hover{background:#2F618C}
+html.locked body>*:not(#neek-gate){display:none!important}
+#neek-gate{position:fixed;inset:0;z-index:99999;background:linear-gradient(150deg,#142A45 55%,#1d3d5f);display:flex;align-items:center;justify-content:center;font-family:Vazirmatn,Tahoma,sans-serif;padding:20px}
+#neek-gate .box{background:#fff;border-radius:18px;padding:34px 30px;max-width:400px;width:100%;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+#neek-gate h1{color:#142A45;margin:0 0 6px;font-size:26px;letter-spacing:2px}
+#neek-gate .tag{color:#C49A3C;font-weight:700;margin-bottom:18px}
+#neek-gate p{color:#22303e;line-height:1.9}
+#neek-gate input{width:100%;padding:13px;font-size:18px;border:2px solid #2F618C;border-radius:10px;text-align:center;direction:ltr;box-sizing:border-box}
+#neek-gate button{width:100%;margin-top:14px;padding:13px;font-size:18px;font-weight:800;background:#C49A3C;color:#142A45;border:0;border-radius:10px;cursor:pointer}
+#neek-gate .err{color:#b00020;min-height:28px;font-weight:700}
+</style><script>try{if(sessionStorage.getItem("neek_unlocked")!=="1")document.documentElement.classList.add("locked")}catch(e){document.documentElement.classList.add("locked")}</script></head><body><div id="neek-gate" dir="rtl"><div class="box"><h1>NEEK SPEAK</h1><div class="tag">Powered by EFRL Method</div><p>🔒 این دوره فقط برای مشاهده است.<br>برای ورود، رمز را وارد کنید.</p><input id="neek-pw" type="password" placeholder="رمز عبور" autocomplete="off"><div class="err" id="neek-err"></div><button id="neek-btn" type="button">ورود</button></div></div>
+<script>
+(function(){var H="081eabae00554d9ef73aba4c7a97e96e05e9a115e838830efad65525792c5025";
+document.addEventListener("contextmenu",function(e){e.preventDefault()});document.addEventListener("dragstart",function(e){e.preventDefault()});
+function unlocked(){try{return sessionStorage.getItem("neek_unlocked")==="1"}catch(e){return false}}
+if(unlocked()){document.documentElement.classList.remove("locked");var g=document.getElementById("neek-gate");if(g)g.remove();return}
+document.documentElement.classList.add("locked");
+async function check(){var v=document.getElementById("neek-pw").value.trim();
+var buf=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v));
+var hex=[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,"0")).join("");
+if(hex===H){try{sessionStorage.setItem("neek_unlocked","1")}catch(e){}document.documentElement.classList.remove("locked");document.getElementById("neek-gate").remove();}
+else{document.getElementById("neek-err").textContent="رمز نادرست است؛ دوباره تلاش کنید.";}}
+document.getElementById("neek-btn").addEventListener("click",check);
+document.getElementById("neek-pw").addEventListener("keydown",function(e){if(e.key==="Enter")check()});
+})();
+</script>
 <header><div class="brand">NEEK SEGAL · NEEK SPEAK</div>
 <h1>بستهٔ درس پلاس ۰۷ ـ هم‌آیی‌ها: کلمه‌هایی که با هم می‌آیند</h1>
 <div class="en-title">Plus Lesson 07: Collocations: Words That Go Together · Plus — Advanced Expressions</div>
@@ -29,22 +59,22 @@ footer{text-align:center;color:#5a6b7a;padding:24px;font-size:13px}
 <a class="dl" href="app.html">باز کردن اپلیکیشن درس</a></div>
 <div class="card"><h2>📘 کتاب زبان‌آموز</h2>
 <p>PDF، ۲۰ صفحه: ۶ قالب ساختاری، بانک عبارت‌های جایگزین با نشان لحن رسمی/خودمانی/خیابانی، دو مکالمه، تمرین، مأموریت عملی و تکلیف.</p>
-<a class="dl" href="student-book.pdf">مشاهده و دانلود PDF</a></div>
+<details class="viewbox"><summary>👁 مشاهدهٔ PDF (فقط مشاهده)</summary><div class="viewer"><iframe src="student-book.pdf#toolbar=0&navpanes=0" title="مشاهدهٔ PDF" loading="lazy"></iframe><div class="wm">NEEK SPEAK — نسخهٔ مشاهده</div></div></details></div>
 <div class="card"><h2>🧑‍🏫 راهنمای مدرس</h2>
 <p>PDF، ۱۲ صفحه: زمان‌بندی دقیقه‌ای تدریس، طرح تخته، پاسخ‌نامه و روبریک ارزیابی.</p>
-<a class="dl" href="teachers-guide.pdf">مشاهده و دانلود PDF</a></div>
+<details class="viewbox"><summary>👁 مشاهدهٔ PDF (فقط مشاهده)</summary><div class="viewer"><iframe src="teachers-guide.pdf#toolbar=0&navpanes=0" title="مشاهدهٔ PDF" loading="lazy"></iframe><div class="wm">NEEK SPEAK — نسخهٔ مشاهده</div></div></details></div>
 <div class="card"><h2>🖥️ پاورپوینت کلاسی</h2>
 <p>۲۳ اسلاید فارسی و انگلیسی با یادداشت مدرس روی هر اسلاید.</p>
-<a class="dl" href="lesson-plus-07-slides.pptx">دانلود پاورپوینت</a>
-<a class="dl alt" href="lesson-plus-07-slides.pdf">پیش‌نمایش PDF اسلایدها</a></div>
+<span class="dl alt">🖥 اسلایدها را در نمایشگر زیر ببینید</span>
+<details class="viewbox"><summary>👁 مشاهدهٔ اسلایدها (فقط مشاهده)</summary><div class="viewer"><iframe src="lesson-plus-07-slides.pdf#toolbar=0&navpanes=0" title="مشاهدهٔ اسلایدها" loading="lazy"></iframe><div class="wm">NEEK SPEAK — نسخهٔ مشاهده</div></div></details></div>
 <div class="card"><h2>🎧 پادکست درس</h2>
 <img class="cover" src="podcast-cover.jpg" alt="کاور پادکست NEEK SPEAK">
 <p>دو صدای مدرس و زبان‌آموز با مکث تمرین و تکرار؛ درس پلاس ۰۷: هم‌آیی‌ها: کلمه‌هایی که با هم می‌آیند.</p>
-<audio controls preload="none" src="podcast-lesson-plus-07.mp3"></audio>
-<a class="dl" href="podcast-lesson-plus-07.mp3" download>دانلود فایل صوتی</a></div>
+<audio controls controlsList="nodownload" oncontextmenu="return false" preload="none" src="podcast-lesson-plus-07.mp3"></audio>
+</div>
 <div class="card"><h2>🃏 فلش‌کارت چاپی</h2>
 <p>۱۸ کارت دورو تصویری آمادهٔ چاپ روی A4؛ روی کارت تصویر و انگلیسی، پشت کارت فارسی.</p>
-<a class="dl" href="flashcards.pdf">مشاهده و دانلود PDF</a></div>
+<details class="viewbox"><summary>👁 مشاهدهٔ PDF (فقط مشاهده)</summary><div class="viewer"><iframe src="flashcards.pdf#toolbar=0&navpanes=0" title="مشاهدهٔ PDF" loading="lazy"></iframe><div class="wm">NEEK SPEAK — نسخهٔ مشاهده</div></div></details></div>
 </main>
 <footer><div class="tagline">NEEK SPEAK – Powered by EFRL Method</div>
 مؤسسهٔ زبان نیک سگال (NEEK SEGAL Language Institute) · دورهٔ مکالمهٔ NEEK SPEAK · متد اختصاصی EFRL ـ English for Real Life<br>
